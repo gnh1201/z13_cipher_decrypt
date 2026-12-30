@@ -162,6 +162,18 @@ Suggested next steps:
 4. Compare observed match counts with randomized-pattern baselines.
 5. Keep exact pattern matches separate from approximate spelling similarities and documentary research.
 
+## 9. License
+
+Unless otherwise noted, the original research documentation and materials in this repository are licensed under **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**.
+
+You may share and adapt the licensed material for non-commercial purposes, provided that you give appropriate credit, link to the license, indicate changes, and distribute adaptations under the same license.
+
+- [License deed](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- [Full legal code](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode)
+- [LICENSE](LICENSE)
+
+Third-party materials, Census source datasets, and referenced content may be subject to separate rights or terms. This repository's license notice does not relicense those materials.
+
 ---
 
 *This repository documents exploratory research. It is not an official law-enforcement finding and does not identify, accuse, or name any person.*
