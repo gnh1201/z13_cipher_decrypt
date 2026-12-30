@@ -1,0 +1,167 @@
+# Z13 Cipher Pattern Research
+
+> **Status: exploratory / unsolved.** This repository records a pattern-matching experiment on the Zodiac Killer's 13-symbol cipher (Z13). It does not claim to decrypt the cipher, identify a person, or establish anyone's involvement in the case.
+
+## Research question
+
+This experiment asks whether a 13-character string formed from a first name and surname can share Z13's repeated-symbol pattern when selected groups of visually distinct cipher symbols are treated as equivalent.
+
+This is a constrained pattern-search experiment. It does not recover plaintext letters, establish a substitution key, or prove that Z13 encodes a person's name.
+
+## 1. Working transcription
+
+The working transcription used here is:
+
+```text
+A E N z 0 K 0 M 0 [ N A M
+```
+
+There are 13 positions and 8 distinct symbol classes.
+
+- `0` is a text placeholder for the repeated circle containing an X-shaped mark. It is not the numeral zero.
+- `z` and `[` are convenient placeholders for distinctive glyphs. They are not claims that the source glyphs are the literal Latin letter or punctuation mark.
+
+Repeated positions (zero-based):
+
+| Placeholder | Positions |
+|---|---|
+| A | 0, 11 |
+| N | 2, 10 |
+| M | 7, 12 |
+| 0 (circled X-like glyph) | 4, 6, 8 |
+| E, z, K, [ | each occurs once |
+
+Renaming symbol classes in order of first appearance gives the baseline canonical equality pattern:
+
+```text
+ABCDEFEGEHCAG
+```
+
+A canonical pattern records only which positions are equal. It does not assign plaintext letters.
+
+## 2. Normalization hypotheses
+
+For each experiment, choose a group of (k) distinct cipher-symbol classes and treat all symbols in that group as one shared plaintext-letter class. Every unselected class remains distinct.
+
+For example, under the two-symbol hypothesis `A=E`, the working transcription becomes:
+
+```text
+A A N z 0 K 0 M 0 [ N A M
+```
+
+Its canonical equality pattern is:
+
+```text
+AABCDEDFDGBAF
+```
+
+This equality is an experimental assumption, not evidence that the two glyphs encrypt the same letter.
+
+There are eight distinct symbol classes. The number of independent groups tested at each size is:
+
+| Merged symbol classes | Hypotheses |
+|---:|---:|
+| 2 | 28 |
+| 3 | 56 |
+| 4 | 70 |
+| 5 | 56 |
+
+Each group size is tested independently. A three-symbol merge is not cumulative with a two-symbol merge.
+
+## 3. Name-data matching
+
+The search used supplied CSV exports of the US Census Bureau's 2020 first-name and surname datasets:
+
+- `Names2020_FirstNames_Sex(Sheet1).csv`
+- `Names2020_LastNames_RaceHispanic(Sheet1).csv`
+
+The source XLSX files can be obtained from the Census Bureau:
+
+- [2020 Census first names](https://www2.census.gov/topics/genealogy/2020surnames/Names2020_FirstNames_Sex.xlsx)
+- [2020 Census last names](https://www2.census.gov/topics/genealogy/2020surnames/Names2020_LastNames_RaceHispanic.xlsx)
+- [Census Bureau 2020 names page](https://www.census.gov/topics/population/genealogy/data/2020_surnames.html)
+
+### Matching procedure
+
+1. Generate the normalized 13-position equality pattern for each merge hypothesis.
+2. Combine first names and surnames, without a space, to form 13-character strings.
+3. Convert each candidate string to the same canonical equality pattern.
+4. Retain exact pattern matches.
+5. Record the hypothesis and the separate Census frequency counts.
+
+The matching rule is exact across all 13 positions. The experiment does not use phonetic matching, spelling correction, initials, aliases, transposition, or approximate edit distance.
+
+### Frequency-score limitation
+
+Some result rows are ranked using:
+
+`first-name frequency × surname frequency`
+
+This is only a rough sorting proxy based on two separate marginal counts. The Census datasets do not provide the frequency of a particular first-name/surname combination. The product is not a count of people with that full name, nor a probability that the combination existed or is the cipher solution.
+
+## 4. Results
+
+The following aggregate counts are from the reported runs using the supplied Census CSV files and the exact-pattern rule:
+
+| Merged symbol classes | Hypotheses tested | Hypotheses with at least one match | Matching rows |
+|---:|---:|---:|---:|
+| 2 | 28 | 23 | 371 |
+| 3 | 56 | 11 | 29 |
+| 4 | 70 | 2 | 2 |
+| 5 | 56 | 0 | 0 |
+
+These are matching rows across hypotheses, not necessarily unique people or unique full-name strings. One string may match more than one hypothesis.
+
+### Candidate privacy
+
+Candidate full names are intentionally not reproduced in this README. The pattern matches are speculative outputs, not verified identities or case leads. No identity inference should be made from a match.
+
+## 5. Official records and FOIA references
+
+For primary-source government material, consult:
+
+- [FBI FOIA Log 2018, Part 1](https://vault.fbi.gov/foia-log-2018-part-01/FOIA%20Log%202018%20Part%2001%20%28Final%29/)
+- [FBI FOIA Log 2021, Part 1](https://vault.fbi.gov/foia-log-2021-part-01/FOIA%20Log%202021%20Part%2001%20%28Final%29/)
+- [FBI Vault: The Zodiac Killer](https://vault.fbi.gov/The%20Zodiac%20Killer)
+
+**Important:** A person's name appearing as the subject of a FOIA request log is not, by itself, proof that the person was a Zodiac suspect, was investigated in connection with the case, or was implicated in a crime. A FOIA log documents a records request; the underlying released records must be read and evaluated separately. This repository makes no claims about family relationships, private life, or anyone's involvement in the case.
+
+## 6. Limitations
+
+- Z13 is only 13 symbols long. Many strings and assumptions can share a short equality pattern.
+- The experiment assumes that selected distinct cipher symbols can be treated as one plaintext-letter class. That assumption has not been independently established.
+- The known Z408 and Z340 solutions do not establish that Z13 uses the same cipher method.
+- This search does not test every possible cipher system, including transposition, polyalphabetic methods, null symbols, spelling variation, or non-name plaintext.
+- Census first-name and surname lists are aggregate datasets, not a verified directory of full-name combinations.
+- A pattern match does not establish that a full-name combination belongs to a particular person, connects that person to the Zodiac case, or identifies the Zodiac Killer.
+
+**Z13 remains unsolved. No candidate should be described as the identified Zodiac Killer on the basis of this experiment.**
+
+## 7. References
+
+- [Open Cryptology: On the 32-Character Zodiac Cipher](https://opencryptology.org/2023/982/text)
+- [FBI Vault: The Zodiac Killer](https://vault.fbi.gov/The%20Zodiac%20Killer)
+- [Wolfram: The Solution of the Zodiac Killer's 340-Character Cipher](https://blog.wolfram.com/2021/03/24/the-solution-of-the-zodiac-killers-340-character-cipher/)
+- [Virginia Tech: The New Cryptographers](https://news.vt.edu/articles/2021/04/the-new-cryptographers.html)
+
+## 8. Repository files
+
+The repository contains the four-symbol-merge experiment:
+
+- `z13_quad_merge_search.py` — search script
+- `z13_census_quad_hypothesis_summary.csv` — hypothesis summary
+- `z13_census_quad_name_matches.csv` — matching rows
+
+The script expects the two Census CSV input files listed above at the paths configured in the script. The input datasets are not included in this repository.
+
+Suggested next steps:
+
+1. Add a unified script for merge sizes 2 through 7.
+2. Add unit tests for canonical-pattern generation and hypothesis enumeration.
+3. Record input-file hashes and run parameters.
+4. Compare observed match counts with randomized-pattern baselines.
+5. Keep exact pattern matches separate from approximate spelling similarities and documentary research.
+
+---
+
+*This repository documents exploratory research. It is not an official law-enforcement finding and does not identify, accuse, or name any person.*
