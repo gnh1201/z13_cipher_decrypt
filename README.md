@@ -144,6 +144,8 @@ This observation does not establish that either name identifies a real person co
 
 ### Overlap with Previously Published Z13 Candidate Research
 
+To look for overlaps with previously published Z13 candidate research as broadly as possible, this comparison includes results from the baseline four-symbol-merge experiment and the additional 3+2 experiment, as well as a further 2+2+2 experiment. The 2+2+2 experiment treats three disjoint pairs of cipher-symbol classes as three separate merged groups. These experiments broaden the set of tested normalization hypotheses; they do not provide independent confirmation of any candidate.
+
 The table lists candidate surnames from our Census-based pattern search alongside related surnames in previously published Z13 candidate discussions. HABASH, HARRAH, and RESENDES are exact surname overlaps; HANASH and HADASH are spelling similarities to HABASH.
 
 | Surname | Our candidate(s) | Our method | Previously published candidate(s) |
