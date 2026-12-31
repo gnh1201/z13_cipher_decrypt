@@ -130,6 +130,17 @@ This is an observation about two outputs from separate pattern-matching experime
 
 The complete 3+2 matching rows and the summary of the 24 matching hypotheses are included in the repository files listed below.
 
+### Observed Name Similarity and the Gaikowski Family
+
+The names **GENEVEVE** and **GENEVIVE**, independently produced by the four-symbol-merge and 3+2 pattern-matching experiments, show a notable spelling resemblance to **Genevieve**.
+
+For example, the name **Genevieve** appears in family relationship records associated with the **Gaikowski** family. This is an observation about a name appearing in family records, not evidence that either pattern-matching result refers to a particular person.
+
+The Gaikowski surname also appears in FBI FOIA-related records. However, these name and record associations do not establish a connection to the Zodiac case, nor do they demonstrate that the Z13 cipher encodes a member of the Gaikowski family.
+
+**This is an exploratory observation, not evidence of criminal involvement or identification.**
+
+
 ## 5. Official records and FOIA references
 
 For primary-source government material, consult:
