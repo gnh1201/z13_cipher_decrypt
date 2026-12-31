@@ -151,12 +151,13 @@ The table lists candidate surnames from our Census-based pattern search alongsid
 | HABASH | `SHAHANA HABASH`, `SHAHARA HABASH` | 3+2 | `SHAD ASA HABASH`, `SEAN ASA HABASH`, `STAN ASA HABASH` (glurk) |
 | HABASH | `SHABANA HABASH` | 2+2+2 | Same proposals above |
 | HARRAH | `AIRIANA HARRAH` | 2+2+2 | `ADRIAN A HARRAH` (glurk) |
+| HARRAH | `AARIANA HARRAH`, `ARRIANA HARRAH` | 3+2 | Same proposal above |
 | RESENDES | `ENDRE RESENDES` | 2+2+2 | `EDDIE RESENDES` (discussed by David Oranchak) |
 | HANASH | `SHAHARA HANASH` | 3+2 | HABASH proposals listed above |
 | HANASH | `SHANAYA HANASH`, `SHAWANA HANASH` | 2+2+2 | HABASH proposals listed above |
 | HADASH | `SHARADA HADASH`, `SHADAYA HADASH` | 2+2+2 | HABASH proposals listed above |
 
-**Interpretation:** HABASH, HARRAH, and RESENDES are exact surname overlaps; HANASH and HADASH are spelling similarities to HABASH. The complete names differ. The grouping method identifies which symbol-merging experiment produced each of our candidates. These pattern matches are not verified identities or evidence of any connection to the Zodiac case. Census first-name and surname frequency tables do not establish actual full-name combinations.
+**Interpretation:** HABASH, HARRAH, and RESENDES are exact surname overlaps; HANASH and HADASH are spelling similarities to HABASH. For HARRAH, our Census-based search produced three first-name variants across two experiments: `AIRIANA` in 2+2+2 and `AARIANA` and `ARRIANA` in 3+2. The previously published candidate shown here is `ADRIAN A HARRAH`. The complete names differ. The grouping method identifies which symbol-merging experiment produced each of our candidates. These pattern matches are not verified identities or evidence of any connection to the Zodiac case. Census first-name and surname frequency tables do not establish actual full-name combinations.
 
 **References:** [Z13 Solutions – Zodiac Killer Ciphers Wiki](https://zodiackillerciphers.com/wiki/index.php?title=Z13_Solutions) (glurk proposals); [David Oranchak's discussion](https://zodiackillerciphers.com/my-name-is-sarah-the-horse/); [related forum discussion](https://www.tapatalk.com/groups/zodiackillerfr/my-name-is-possible-solution-t1049.html).
 
@@ -169,7 +170,6 @@ For example, the name **Genevieve** appears in family relationship records assoc
 The Gaikowski surname also appears in FBI FOIA-related records. However, these name and record associations do not establish a connection to the Zodiac case, nor do they demonstrate that the Z13 cipher encodes a member of the Gaikowski family.
 
 **This is an exploratory observation, not evidence of criminal involvement or identification.**
-
 
 ## 5. Official records and FOIA references
 
