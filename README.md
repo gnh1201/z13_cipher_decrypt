@@ -132,70 +132,30 @@ The complete 3+2 matching rows and the summary of the 24 matching hypotheses are
 
 ### Overlap with Previously Published Z13 Candidate Research
 
-Our Census-based pattern search produced several surnames that also appear in previously published Z13 candidate discussions.
+The following table summarizes surname overlaps between our Census-based pattern search and previously published Z13 candidate discussions.
 
-#### HABASH
+| Surname | Our candidate(s) | Our method | Previously published candidate(s) |
+|---|---|---|---|
+| **HABASH** | `SHAHANA HABASH`, `SHAHARA HABASH` | 3+2 | `SHAD ASA HABASH`, `SEAN ASA HABASH`, `STAN ASA HABASH` (glurk) |
+| **HABASH** | `SHABANA HABASH` | 2+2+2 | Same proposals above |
+| **HARRAH** | `AIRIANA HARRAH` | 2+2+2 | `ADRIAN A HARRAH` (glurk) |
+| **RESENDES** | `ENDRE RESENDES` | 2+2+2 | `EDDIE RESENDES` (discussed by David Oranchak) |
 
-Our experiments generated:
+#### Similar spelling patterns
 
-| Candidate | Analysis method |
-|---|---|
-| `SHAHANA HABASH` | 3+2 grouping |
-| `SHAHARA HABASH` | 3+2 grouping |
-| `SHABANA HABASH` | 2+2+2 grouping |
+These candidates do not share an exact surname with the previous proposals, but have spelling similarities to HABASH:
 
-The 3+2 method merges one group of three cipher-symbol classes and a separate pair. The 2+2+2 method merges three independent pairs.
+| Our candidate | Method | Similar surname |
+|---|---|---|
+| `SHAHARA HANASH` | 3+2 | HANASH |
+| `SHANAYA HANASH` | 2+2+2 | HANASH |
+| `SHAWANA HANASH` | 2+2+2 | HANASH |
+| `SHARADA HADASH` | 2+2+2 | HADASH |
+| `SHADAYA HADASH` | 2+2+2 | HADASH |
 
-Previously published candidates attributed to **glurk** include:
+**Interpretation:** The overlaps are at the surname level only; the complete names differ. The grouping method identifies which symbol-merging experiment produced each of our candidates. These pattern matches are not verified identities or evidence of any connection to the Zodiac case. Census first-name and surname frequency tables do not establish actual full-name combinations.
 
-- `SHAD ASA HABASH`
-- `SEAN ASA HABASH`
-- `STAN ASA HABASH`
-
-The overlap is the surname HABASH, not the complete name.
-
-Other similar surnames appeared in our experiments:
-
-| Candidate | Analysis method |
-|---|---|
-| `SHAHARA HANASH` | 3+2 grouping |
-| `SHANAYA HANASH` | 2+2+2 grouping |
-| `SHAWANA HANASH` | 2+2+2 grouping |
-| `SHARADA HADASH` | 2+2+2 grouping |
-| `SHADAYA HADASH` | 2+2+2 grouping |
-
-HANASH and HADASH are spelling similarities, not exact HABASH matches.
-
-#### HARRAH
-
-Our **2+2+2 grouping** experiment generated:
-
-- `AIRIANA HARRAH`
-
-A previously published homophonic Z13 proposal attributed to **glurk** is:
-
-- `ADRIAN A HARRAH`
-
-The overlap is the surname HARRAH; the complete names are different. The candidate shown above is the result of the 2+2+2 experiment, not a confirmed 3+2 result.
-
-#### RESENDES
-
-Our 2+2+2 experiment generated:
-
-- `ENDRE RESENDES`
-
-A previously discussed Z13 candidate is:
-
-- `EDDIE RESENDES` — discussed by David Oranchak in the context of homophonic assignments.
-
-These are different full names, sharing only the surname RESENDES.
-
-References:
-- [Z13 Solutions – Zodiac Killer Ciphers Wiki](https://zodiackillerciphers.com/wiki/index.php?title=Z13_Solutions) — includes the glurk proposals for HABASH and HARRAH.
-- [My Name Is… Sarah The Horse? – Zodiac Killer Ciphers](https://zodiackillerciphers.com/my-name-is-sarah-the-horse/)
-- [Related forum discussion](https://www.tapatalk.com/groups/zodiackillerfr/my-name-is-possible-solution-t1049.html)
-
-**Note:** These are pattern-matching results, not verified identities. Census first-name and surname frequency tables do not establish actual full-name combinations. Surname overlaps with earlier Z13 proposals are observations, not independent evidence or proof of any connection to the Zodiac case.
+**References:** [Z13 Solutions – Zodiac Killer Ciphers Wiki](https://zodiackillerciphers.com/wiki/index.php?title=Z13_Solutions) (glurk proposals); [David Oranchak's discussion](https://zodiackillerciphers.com/my-name-is-sarah-the-horse/); [related forum discussion](https://www.tapatalk.com/groups/zodiackillerfr/my-name-is-possible-solution-t1049.html).
 
 ### Observed Name Similarity and the Gaikowski Family
 
