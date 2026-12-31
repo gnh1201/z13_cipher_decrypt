@@ -126,10 +126,10 @@ There are 560 such hypotheses. Using the same exact 13-position equality-pattern
 
 Two separate experiments produced candidates with the same surname and very similar first names:
 
-| Experiment | Candidate | First-name length | Surname |
-|---|---|---:|---|
-| Four-symbol merge | `GENEVEVE VINGE` | 8 | VINGE |
-| 3+2 grouping | `GENEVIVE VINGE` | 8 | VINGE |
+| Experiment | Candidate | First name | First-name length | Surname | Surname length |
+|---|---|---|---:|---|---:|
+| Four-symbol merge | `GENEVEVE VINGE` | GENEVEVE | 8 | VINGE | 5 |
+| 3+2 grouping | `GENEVIVE VINGE` | GENEVIVE | 8 | VINGE | 5 |
 
 The first names differ at **zero-based position 5**:
 
