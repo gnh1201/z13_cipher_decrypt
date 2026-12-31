@@ -162,7 +162,7 @@ For primary-source government material, consult:
 
 The repository contains the four-symbol-merge experiment and the additional 3+2 results:
 
-- `z13_quad_merge_search.py` — four-symbol-merge search script
+- `01_z13_quad_merge_search.py` — four-symbol-merge search script
 - `02_z13_32_validation.py` — 3+2 hypothesis generation and exact-pattern validation script
 - `01_z13_census_quad_hypothesis_summary.csv` — four-symbol-merge hypothesis summary
 - `01_z13_census_quad_name_matches.csv` — four-symbol-merge matching rows
