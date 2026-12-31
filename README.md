@@ -144,19 +144,19 @@ This observation does not establish that either name identifies a real person co
 
 ### Overlap with Previously Published Z13 Candidate Research
 
-The table combines exact surname overlaps and looser spelling similarities between candidates from our Census-based pattern search and previously published Z13 candidate discussions. The relationship column distinguishes the two types of comparison.
+The table lists candidate surnames from our Census-based pattern search alongside related surnames in previously published Z13 candidate discussions. HABASH, HARRAH, and RESENDES are exact surname overlaps; HANASH and HADASH are spelling similarities to HABASH.
 
-| Relationship | Our candidate(s) | Our method | Previously published candidate(s) |
+| Surname | Our candidate(s) | Our method | Previously published candidate(s) |
 |---|---|---|---|
-| Exact: **HABASH** | `SHAHANA HABASH`, `SHAHARA HABASH` | 3+2 | `SHAD ASA HABASH`, `SEAN ASA HABASH`, `STAN ASA HABASH` (glurk) |
-| Exact: **HABASH** | `SHABANA HABASH` | 2+2+2 | Same proposals above |
-| Exact: **HARRAH** | `AIRIANA HARRAH` | 2+2+2 | `ADRIAN A HARRAH` (glurk) |
-| Exact: **RESENDES** | `ENDRE RESENDES` | 2+2+2 | `EDDIE RESENDES` (discussed by David Oranchak) |
-| Similar: **HABASH** | `SHAHARA HANASH` | 3+2 | HABASH proposals listed above |
-| Similar: **HABASH** | `SHANAYA HANASH`, `SHAWANA HANASH` | 2+2+2 | HABASH proposals listed above |
-| Similar: **HABASH** | `SHARADA HADASH`, `SHADAYA HADASH` | 2+2+2 | HABASH proposals listed above |
+| HABASH | `SHAHANA HABASH`, `SHAHARA HABASH` | 3+2 | `SHAD ASA HABASH`, `SEAN ASA HABASH`, `STAN ASA HABASH` (glurk) |
+| HABASH | `SHABANA HABASH` | 2+2+2 | Same proposals above |
+| HARRAH | `AIRIANA HARRAH` | 2+2+2 | `ADRIAN A HARRAH` (glurk) |
+| RESENDES | `ENDRE RESENDES` | 2+2+2 | `EDDIE RESENDES` (discussed by David Oranchak) |
+| HANASH | `SHAHARA HANASH` | 3+2 | HABASH proposals listed above |
+| HANASH | `SHANAYA HANASH`, `SHAWANA HANASH` | 2+2+2 | HABASH proposals listed above |
+| HADASH | `SHARADA HADASH`, `SHADAYA HADASH` | 2+2+2 | HABASH proposals listed above |
 
-**Interpretation:** The exact overlaps are at the surname level only; the complete names differ. HANASH and HADASH are spelling similarities to HABASH, not exact surname matches. The grouping method identifies which symbol-merging experiment produced each of our candidates. These pattern matches are not verified identities or evidence of any connection to the Zodiac case. Census first-name and surname frequency tables do not establish actual full-name combinations.
+**Interpretation:** HABASH, HARRAH, and RESENDES are exact surname overlaps; HANASH and HADASH are spelling similarities to HABASH. The complete names differ. The grouping method identifies which symbol-merging experiment produced each of our candidates. These pattern matches are not verified identities or evidence of any connection to the Zodiac case. Census first-name and surname frequency tables do not establish actual full-name combinations.
 
 **References:** [Z13 Solutions – Zodiac Killer Ciphers Wiki](https://zodiackillerciphers.com/wiki/index.php?title=Z13_Solutions) (glurk proposals); [David Oranchak's discussion](https://zodiackillerciphers.com/my-name-is-sarah-the-horse/); [related forum discussion](https://www.tapatalk.com/groups/zodiackillerfr/my-name-is-possible-solution-t1049.html).
 
