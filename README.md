@@ -144,22 +144,22 @@ This observation does not establish that either name identifies a real person co
 
 ### Overlap with Previously Published Z13 Candidate Research
 
-To look for overlaps with previously published Z13 candidate research as broadly as possible, this comparison includes results from the baseline four-symbol-merge experiment and the additional 3+2 experiment, as well as a further 2+2+2 experiment. The 2+2+2 experiment treats three disjoint pairs of cipher-symbol classes as three separate merged groups. These experiments broaden the set of tested normalization hypotheses; they do not provide independent confirmation of any candidate.
+To identify possible overlaps with previously published Z13 candidates, we compared results from three pattern-search configurations: the four-symbol merge, the 3+2 grouping, and the 2+2+2 grouping. The last configuration adds three separate pairwise merges, expanding the set of normalization hypotheses examined. These are alternative pattern-search assumptions, not independent confirmations.
 
-The table lists candidate surnames from our Census-based pattern search alongside related surnames in previously published Z13 candidate discussions. HABASH, HARRAH, and RESENDES are exact surname overlaps; HANASH and HADASH are spelling similarities to HABASH.
-
-| Surname | Our candidate(s) | Our method | Previously published candidate(s) |
+| Surname | Our candidate(s) | Method | Previously published candidate(s) |
 |---|---|---|---|
 | HABASH | `SHAHANA HABASH`, `SHAHARA HABASH` | 3+2 | `SHAD ASA HABASH`, `SEAN ASA HABASH`, `STAN ASA HABASH` (glurk) |
 | HABASH | `SHABANA HABASH` | 2+2+2 | Same proposals above |
 | HARRAH | `AIRIANA HARRAH` | 2+2+2 | `ADRIAN A HARRAH` (glurk) |
 | HARRAH | `AARIANA HARRAH`, `ARRIANA HARRAH` | 3+2 | Same proposal above |
 | RESENDES | `ENDRE RESENDES` | 2+2+2 | `EDDIE RESENDES` (discussed by David Oranchak) |
-| HANASH | `SHAHARA HANASH` | 3+2 | HABASH proposals listed above |
-| HANASH | `SHANAYA HANASH`, `SHAWANA HANASH` | 2+2+2 | HABASH proposals listed above |
-| HADASH | `SHARADA HADASH`, `SHADAYA HADASH` | 2+2+2 | HABASH proposals listed above |
+| HANASH | `SHAHARA HANASH` | 3+2 | Similar spelling to HABASH proposals above |
+| HANASH | `SHANAYA HANASH`, `SHAWANA HANASH` | 2+2+2 | Similar spelling to HABASH proposals above |
+| HADASH | `SHARADA HADASH`, `SHADAYA HADASH` | 2+2+2 | Similar spelling to HABASH proposals above |
 
-**Interpretation:** HABASH, HARRAH, and RESENDES are exact surname overlaps; HANASH and HADASH are spelling similarities to HABASH. For HARRAH, our Census-based search produced three first-name variants across two experiments: `AIRIANA` in 2+2+2 and `AARIANA` and `ARRIANA` in 3+2. The previously published candidate shown here is `ADRIAN A HARRAH`. The complete names differ. The grouping method identifies which symbol-merging experiment produced each of our candidates. These pattern matches are not verified identities or evidence of any connection to the Zodiac case. Census first-name and surname frequency tables do not establish actual full-name combinations.
+The exact surname overlaps are **HABASH**, **HARRAH**, and **RESENDES**. **HANASH** and **HADASH** are spelling variants resembling **HABASH**, rather than exact surname matches. For HARRAH, our search returned three first-name variants across two configurations: `AIRIANA` in 2+2+2, and `AARIANA` and `ARRIANA` in 3+2. The previously published candidate is `ADRIAN A HARRAH`; none of our complete names is an exact match.
+
+These are candidate-string and surname-level overlaps only. The Census first-name and surname tables do not establish that a particular full-name combination belonged to a real person. Nor do these similarities establish any connection to the Zodiac case. Since all configurations analyze the same short cipher, results across them should not be treated as independent evidence.
 
 **References:** [Z13 Solutions – Zodiac Killer Ciphers Wiki](https://zodiackillerciphers.com/wiki/index.php?title=Z13_Solutions) (glurk proposals); [David Oranchak's discussion](https://zodiackillerciphers.com/my-name-is-sarah-the-horse/); [related forum discussion](https://www.tapatalk.com/groups/zodiackillerfr/my-name-is-possible-solution-t1049.html).
 
