@@ -112,9 +112,23 @@ The following aggregate counts are from the reported runs using the supplied Cen
 
 These are matching rows across hypotheses, not necessarily unique people or unique full-name strings. One string may match more than one hypothesis.
 
-### Candidate privacy
+### Additional experiment: two separate merge groups (3+2)
 
-Candidate full names are intentionally not reproduced in this README. The pattern matches are speculative outputs, not verified identities or case leads. No identity inference should be made from a match.
+A second experiment tested two disjoint merge groups at the same time: one group of three distinct cipher-symbol classes and one group of two other distinct classes. The two groups are treated as separate plaintext-letter classes; all remaining symbol classes stay distinct.
+
+There are 560 such hypotheses. Using the same exact 13-position equality-pattern matching procedure and the same supplied Census datasets, 24 hypotheses produced at least one match, yielding 74 matching rows.
+
+| Experiment | Hypotheses tested | Hypotheses with at least one match | Matching rows |
+|---|---:|---:|---:|
+| 3+2 | 560 | 24 | 74 |
+
+### Similar names across the four-symbol and 3+2 experiments
+
+The existing four-symbol-merge results include **GENEVEVE VINGE**. The new 3+2 results include **GENEVIVE VINGE**. These are very similar eight-letter first names paired with the same surname, but they are not identical: the first names differ at zero-based position 5 (`E` in `GENEVEVE` and `I` in `GENEVIVE`).
+
+This is an observation about two outputs from separate pattern-matching experiments. It is not evidence that either name identifies a real person connected to the Zodiac case, and it does not establish that either name is encoded by Z13. The names are published here to document the reproducible research observation, not as an accusation or identity claim.
+
+The complete 3+2 matching rows and the summary of the 24 matching hypotheses are included in the repository files listed below.
 
 ## 5. Official records and FOIA references
 
@@ -146,13 +160,17 @@ For primary-source government material, consult:
 
 ## 8. Repository files
 
-The repository contains the four-symbol-merge experiment:
+The repository contains the four-symbol-merge experiment and the additional 3+2 results:
 
-- `z13_quad_merge_search.py` — search script
-- `z13_census_quad_hypothesis_summary.csv` — hypothesis summary
-- `z13_census_quad_name_matches.csv` — matching rows
+- `z13_quad_merge_search.py` — four-symbol-merge search script
+- `z13_census_quad_hypothesis_summary.csv` — four-symbol-merge hypothesis summary
+- `z13_census_quad_name_matches.csv` — four-symbol-merge matching rows
+- `z13_32_name_matches.csv` — all 74 matching rows from the 3+2 experiment
+- `z13_32_hypothesis_summary_matched.csv` — the 24 hypotheses with at least one match in the 3+2 experiment
 
-The script expects the two Census CSV input files listed above at the paths configured in the script. The input datasets are not included in this repository.
+The 3+2 matching file records the hypothesis, canonical pattern, rank within the hypothesis, first name, surname, separate Census frequency counts, and the marginal-count product proxy. The summary file records each matching hypothesis, its canonical pattern, and its number of matching rows.
+
+The search scripts expect the two Census CSV input files listed above at the paths configured in the scripts. The input datasets are not included in this repository.
 
 Suggested next steps:
 
