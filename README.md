@@ -166,6 +166,16 @@ Other similar surnames appeared in our experiments:
 
 HANASH and HADASH are spelling similarities, not exact HABASH matches.
 
+#### HARRAH
+
+The surname **HARRAH** also appeared in our **3+2** and **2+2+2** grouping experiments.
+
+A previously published homophonic Z13 proposal attributed to **glurk** is:
+
+- `ADRIAN A HARRAH`
+
+The overlap is the surname HARRAH; this is a surname-level correspondence, not a match of the complete name.
+
 #### RESENDES
 
 Our 2+2+2 experiment generated:
@@ -179,7 +189,7 @@ A previously discussed Z13 candidate is:
 These are different full names, sharing only the surname RESENDES.
 
 References:
-- [Z13 Solutions – Zodiac Killer Ciphers Wiki](https://zodiackillerciphers.com/wiki/index.php?title=Z13_Solutions)
+- [Z13 Solutions – Zodiac Killer Ciphers Wiki](https://zodiackillerciphers.com/wiki/index.php?title=Z13_Solutions) — includes the glurk proposals for HABASH and HARRAH.
 - [My Name Is… Sarah The Horse? – Zodiac Killer Ciphers](https://zodiackillerciphers.com/my-name-is-sarah-the-horse/)
 - [Related forum discussion](https://www.tapatalk.com/groups/zodiackillerfr/my-name-is-possible-solution-t1049.html)
 
