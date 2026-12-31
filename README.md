@@ -163,6 +163,7 @@ For primary-source government material, consult:
 The repository contains the four-symbol-merge experiment and the additional 3+2 results:
 
 - `z13_quad_merge_search.py` — four-symbol-merge search script
+- `02_z13_32_validation.py` — 3+2 hypothesis generation and exact-pattern validation script
 - `01_z13_census_quad_hypothesis_summary.csv` — four-symbol-merge hypothesis summary
 - `01_z13_census_quad_name_matches.csv` — four-symbol-merge matching rows
 - `02_z13_32_name_matches.csv` — all 74 matching rows from the 3+2 experiment
@@ -170,7 +171,7 @@ The repository contains the four-symbol-merge experiment and the additional 3+2 
 
 The 3+2 matching file records the hypothesis, canonical pattern, rank within the hypothesis, first name, surname, separate Census frequency counts, and the marginal-count product proxy. The summary file records each matching hypothesis, its canonical pattern, and its number of matching rows.
 
-The search scripts expect the two Census CSV input files listed above at the paths configured in the scripts. The input datasets are not included in this repository.
+Run the 3+2 validation script from a directory containing the two Census CSV input files with `python 02_z13_32_validation.py`. Optional `--first-names`, `--last-names`, and `--output-prefix` arguments allow custom paths. The script writes the complete hypothesis summary and matching rows. The Census input datasets are not included in this repository.
 
 Suggested next steps:
 
