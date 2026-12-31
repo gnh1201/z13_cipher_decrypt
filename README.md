@@ -152,9 +152,9 @@ The table combines exact surname overlaps and looser spelling similarities betwe
 | Exact surname: **HABASH** | `SHABANA HABASH` | 2+2+2 | Same proposals above |
 | Exact surname: **HARRAH** | `AIRIANA HARRAH` | 2+2+2 | `ADRIAN A HARRAH` (glurk) |
 | Exact surname: **RESENDES** | `ENDRE RESENDES` | 2+2+2 | `EDDIE RESENDES` (discussed by David Oranchak) |
-| Similar spelling to **HABASH** | `SHAHARA HANASH` | 3+2 | HABASH proposals listed above |
-| Similar spelling to **HABASH** | `SHANAYA HANASH`, `SHAWANA HANASH` | 2+2+2 | HABASH proposals listed above |
-| Similar spelling to **HABASH** | `SHARADA HADASH`, `SHADAYA HADASH` | 2+2+2 | HABASH proposals listed above |
+| Similar to **HABASH** | `SHAHARA HANASH` | 3+2 | HABASH proposals listed above |
+| Similar to **HABASH** | `SHANAYA HANASH`, `SHAWANA HANASH` | 2+2+2 | HABASH proposals listed above |
+| Similar to **HABASH** | `SHARADA HADASH`, `SHADAYA HADASH` | 2+2+2 | HABASH proposals listed above |
 
 **Interpretation:** The exact overlaps are at the surname level only; the complete names differ. HANASH and HADASH are spelling similarities to HABASH, not exact surname matches. The grouping method identifies which symbol-merging experiment produced each of our candidates. These pattern matches are not verified identities or evidence of any connection to the Zodiac case. Census first-name and surname frequency tables do not establish actual full-name combinations.
 
