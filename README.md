@@ -168,13 +168,15 @@ HANASH and HADASH are spelling similarities, not exact HABASH matches.
 
 #### HARRAH
 
-The surname **HARRAH** also appeared in our **3+2** and **2+2+2** grouping experiments.
+Our **2+2+2 grouping** experiment generated:
+
+- `AIRIANA HARRAH`
 
 A previously published homophonic Z13 proposal attributed to **glurk** is:
 
 - `ADRIAN A HARRAH`
 
-The overlap is the surname HARRAH; this is a surname-level correspondence, not a match of the complete name.
+The overlap is the surname HARRAH; the complete names are different. The candidate shown above is the result of the 2+2+2 experiment, not a confirmed 3+2 result.
 
 #### RESENDES
 
