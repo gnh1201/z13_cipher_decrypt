@@ -122,13 +122,25 @@ There are 560 such hypotheses. Using the same exact 13-position equality-pattern
 |---|---:|---:|---:|
 | 3+2 | 560 | 24 | 74 |
 
-### Similar names across the four-symbol and 3+2 experiments
+### Similar Names Across the Four-Symbol and 3+2 Experiments
 
-The existing four-symbol-merge results include **GENEVEVE VINGE**. The new 3+2 results include **GENEVIVE VINGE**. These are very similar eight-letter first names paired with the same surname, but they are not identical: the first names differ at zero-based position 5 (`E` in `GENEVEVE` and `I` in `GENEVIVE`).
+Two separate experiments produced candidates with the same surname and very similar first names:
 
-This is an observation about two outputs from separate pattern-matching experiments. It is not evidence that either name identifies a real person connected to the Zodiac case, and it does not establish that either name is encoded by Z13. The names are published here to document the reproducible research observation, not as an accusation or identity claim.
+| Experiment | Candidate | First-name length | Surname |
+|---|---|---:|---|
+| Four-symbol merge | `GENEVEVE VINGE` | 8 | VINGE |
+| 3+2 grouping | `GENEVIVE VINGE` | 8 | VINGE |
 
-The complete 3+2 matching rows and the summary of the 24 matching hypotheses are included in the repository files listed below.
+The first names differ at **zero-based position 5**:
+
+| Position | 0 | 1 | 2 | 3 | 4 | **5** | 6 | 7 |
+|---|---|---|---|---|---|---|---|---|
+| Four-symbol merge | G | E | N | E | V | **E** | V | E |
+| 3+2 grouping | G | E | N | E | V | **I** | V | E |
+
+Thus, the two results share the exact surname and seven of the eight first-name characters in the same positions. They are similar pattern-search outputs, not identical names or independent confirmation of a plaintext.
+
+This observation does not establish that either name identifies a real person connected to the Zodiac case or that either name is encoded by Z13. The complete 3+2 matching rows and the summary of its 24 matching hypotheses are included in the repository files listed below.
 
 ### Overlap with Previously Published Z13 Candidate Research
 
