@@ -148,10 +148,10 @@ The table combines exact surname overlaps and looser spelling similarities betwe
 
 | Relationship | Our candidate(s) | Our method | Previously published candidate(s) |
 |---|---|---|---|
-| Exact surname: **HABASH** | `SHAHANA HABASH`, `SHAHARA HABASH` | 3+2 | `SHAD ASA HABASH`, `SEAN ASA HABASH`, `STAN ASA HABASH` (glurk) |
-| Exact surname: **HABASH** | `SHABANA HABASH` | 2+2+2 | Same proposals above |
-| Exact surname: **HARRAH** | `AIRIANA HARRAH` | 2+2+2 | `ADRIAN A HARRAH` (glurk) |
-| Exact surname: **RESENDES** | `ENDRE RESENDES` | 2+2+2 | `EDDIE RESENDES` (discussed by David Oranchak) |
+| Exact: **HABASH** | `SHAHANA HABASH`, `SHAHARA HABASH` | 3+2 | `SHAD ASA HABASH`, `SEAN ASA HABASH`, `STAN ASA HABASH` (glurk) |
+| Exact: **HABASH** | `SHABANA HABASH` | 2+2+2 | Same proposals above |
+| Exact: **HARRAH** | `AIRIANA HARRAH` | 2+2+2 | `ADRIAN A HARRAH` (glurk) |
+| Exact: **RESENDES** | `ENDRE RESENDES` | 2+2+2 | `EDDIE RESENDES` (discussed by David Oranchak) |
 | Similar to **HABASH** | `SHAHARA HANASH` | 3+2 | HABASH proposals listed above |
 | Similar to **HABASH** | `SHANAYA HANASH`, `SHAWANA HANASH` | 2+2+2 | HABASH proposals listed above |
 | Similar to **HABASH** | `SHARADA HADASH`, `SHADAYA HADASH` | 2+2+2 | HABASH proposals listed above |
