@@ -122,7 +122,29 @@ There are 560 such hypotheses. Using the same exact 13-position equality-pattern
 |---|---:|---:|---:|
 | 3+2 | 560 | 24 | 74 |
 
-## 5. Analysis Approach and Candidate Generation
+
+### Candidate Comparison Across the Four-Symbol and 3+2 Experiments
+
+The four-symbol-merge and 3+2 experiments produced two candidates with the same surname and very similar first names:
+
+| Experiment | Candidate | First name | First-name length | Surname | Surname length |
+|---|---|---|---:|---|---:|
+| Four-symbol merge | `GENEVEVE VINGE` | GENEVEVE | 8 | VINGE | 5 |
+| 3+2 grouping | `GENEVIVE VINGE` | GENEVIVE | 8 | VINGE | 5 |
+
+The first names differ at **zero-based position 5**:
+
+| Position | 0 | 1 | 2 | 3 | 4 | **5** | 6 | 7 |
+|---|---|---|---|---|---|---|---|---|
+| Four-symbol merge | G | E | N | E | V | **E** | V | E |
+| 3+2 grouping | G | E | N | E | V | **I** | V | E |
+
+The two results therefore share the exact surname and seven of the eight first-name characters in the same positions. Their similarity motivated further examination of spelling patterns and comparison with previously published Z13 candidate research.
+
+These are outputs of different normalization hypotheses applied to the same short ciphertext and Census datasets. They are not independent confirmations, and the matching procedure does not establish that either string is the original plaintext or belongs to a particular individual. The segment-based encoding hypothesis described above has not been incorporated into this candidate-generation procedure.
+
+
+## 5. Structural Analysis Approach
 
 This research began with an observation about the repeated symbols in the working Z13 transcription:
 
@@ -290,65 +312,6 @@ The previously solved Z408 cipher provided inspiration for examining repeated-sy
 An alternative explanation, in which apparent regularity was deliberately introduced to conceal an otherwise random or complex structure, remains possible. However, the current analysis gives greater weight to the preserved-simplicity interpretation of the central region.
 
 This remains a hypothesis to be tested, not an established property of Z13.
-
-### 5.5. Census-Based Name Matching
-
-If the ciphertext represented a person's name, population datasets could provide useful constraints.
-
-I therefore used publicly available US Census Bureau first-name and surname datasets to search for 13-character name combinations whose equality patterns matched the normalized ciphertext.
-
-The process consisted of:
-
-1. Generating a normalized ciphertext pattern under a selected symbol-merging hypothesis.
-2. Combining a first name and surname into a single 13-character string.
-3. Converting the candidate string into a canonical equality pattern.
-4. Comparing the candidate pattern against the normalized ciphertext pattern.
-5. Retaining candidates that matched all 13 positions exactly.
-
-The four-symbol merge was used as the baseline experiment. Additional experiments explored separate 3+2 and 2+2+2 grouping configurations.
-
-These experiments allowed different assumptions about symbol equivalence to be evaluated without requiring a plaintext substitution key in advance.
-
-**Important methodological distinction:** These Census-based experiments test whether selected distinct ciphertext symbols can be treated as equivalent plaintext-letter classes. They do not implement the alternative model in which repeated plaintext characters may be represented by different ciphertext symbols. The segment-based encoding hypothesis therefore remains a separate research direction.
-
-### 5.6. Candidate Generation
-
-Applying the normalization hypotheses and Census-based pattern search produced two particularly similar candidate strings:
-
-| Experiment | Candidate | First-name length | Surname | Surname length |
-|---|---|---:|---|---:|
-| Four-symbol merge | `GENEVEVE VINGE` | 8 | VINGE | 5 |
-| 3+2 grouping | `GENEVIVE VINGE` | 8 | VINGE | 5 |
-
-Both candidates share the surname `VINGE`. Their first names differ at only one character, at zero-based position 5.
-
-The fact that two different normalization configurations produced such similar strings motivated further investigation into their spelling patterns and possible overlaps with previously published Z13 candidate research.
-
-These results are exploratory pattern matches. They do not establish that either string is the original plaintext, that either name belongs to a particular individual, or that either person has any connection to the Zodiac case.
-
-The candidate-generation results should also be distinguished from the segment-based encoding hypothesis. The latter has not yet been incorporated into the Census matching algorithm.
-
-**Z13 remains unsolved.**
-
-### Similar Names Across the Four-Symbol and 3+2 Experiments
-
-Two separate experiments produced candidates with the same surname and very similar first names:
-
-| Experiment | Candidate | First name | First-name length | Surname | Surname length |
-|---|---|---|---:|---|---:|
-| Four-symbol merge | `GENEVEVE VINGE` | GENEVEVE | 8 | VINGE | 5 |
-| 3+2 grouping | `GENEVIVE VINGE` | GENEVIVE | 8 | VINGE | 5 |
-
-The first names differ at **zero-based position 5**:
-
-| Position | 0 | 1 | 2 | 3 | 4 | **5** | 6 | 7 |
-|---|---|---|---|---|---|---|---|---|
-| Four-symbol merge | G | E | N | E | V | **E** | V | E |
-| 3+2 grouping | G | E | N | E | V | **I** | V | E |
-
-Thus, the two results share the exact surname and seven of the eight first-name characters in the same positions. They are similar pattern-search outputs, not identical names or independent confirmation of a plaintext.
-
-This observation does not establish that either name identifies a real person connected to the Zodiac case or that either name is encoded by Z13. The complete 3+2 matching rows and the summary of its 24 matching hypotheses are included in the repository files listed below.
 
 ### Overlap with Previously Published Z13 Candidate Research
 
