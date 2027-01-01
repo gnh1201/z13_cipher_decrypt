@@ -510,11 +510,13 @@ Suggested next steps:
 
 ## 11. Conclusion
 
-This research combines an initial structural investigation of Z13 with follow-up statistical and documentary analysis. The initial work examined repeated-symbol relationships and alternative grouping configurations to generate candidate patterns. The follow-up work evaluated candidate strings through entropy comparisons with known Zodiac ciphers and searches for similar names in historical records.
+This research combines an initial structural investigation of Z13 with follow-up statistical and documentary analysis. The initial work examined repeated-symbol relationships and alternative grouping configurations to generate candidate patterns. The follow-up work evaluated these candidates through entropy comparisons with known Zodiac ciphers and searches for similar names in historical records.
 
-Two grouping experiments produced the closely related candidates `GENEVEVE VINGE` and `GENEVIVE VINGE`. Later entropy analysis identified `EILEENE NEWLEN` as a close numerical match to Z340 in H3, while historical directories contained the similar name `Eileen Newlen`. These observations offer additional avenues for examination, but they do not independently validate any candidate. The grouping experiments share the same ciphertext and Census datasets, and the entropy comparisons use a simplified simulation model.
+Two grouping experiments produced the closely related candidates `GENEVEVE VINGE` and `GENEVIVE VINGE`. Both share the same 8+5 character structure and seven of eight first-name characters in the same positions. Another candidate, `EILEENE NEWLEN`, had already appeared in the initial pattern-matching results but attracted further attention during subsequent entropy analysis because of its close numerical H3 match to Z340. A similar name, `Eileen Newlen`, was also found in historical directories.
 
-Taken together, the results illustrate how structural, statistical, and documentary methods can provide different perspectives on candidate patterns. They do not establish the plaintext of Z13, identify an individual, or demonstrate a connection to the Zodiac case. **Z13 remains unsolved**, and all candidates in this research should be treated as exploratory hypotheses rather than confirmed solutions.
+These observations provide different avenues for further examination, but do not independently validate any candidate. The grouping experiments share the same ciphertext and Census datasets, while the entropy comparisons rely on a simplified simulation model.
+
+Taken together, the structural, statistical, and documentary investigations offer complementary perspectives on the candidate patterns. However, they do not establish the plaintext of Z13, identify an individual, or demonstrate a connection to the Zodiac case. **Z13 remains unsolved**, and all candidates in this research should be treated as exploratory hypotheses rather than confirmed solutions.
 
 ## 12. License
 
