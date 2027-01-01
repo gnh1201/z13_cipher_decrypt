@@ -5,12 +5,15 @@ This is an exploratory, reproducible model, not a decryption or authenticity tes
 Requires: Python 3.9+ and TextBlob (for its bundled English spelling-frequency list).
 
 Example:
-  python 04_z13_long_cipher_similarity.py --iterations 2000 --seed 1301
+  python scripts/04_z13_long_cipher_similarity.py --iterations 2000 --seed 1301
 """
 from __future__ import annotations
 import argparse, csv, math, random, re, statistics, bisect
 from collections import Counter, defaultdict
 from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+DATA_DIR = REPO_ROOT / 'data'
 
 Z408 = '''9%P/Z/UB%kOR=pX=B
 WV+eGYF69HP@K!qYe
@@ -286,7 +289,7 @@ def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--iterations',type=int,default=2000)
     ap.add_argument('--seed',type=int,default=1301)
-    ap.add_argument('--csv',default='z13_long_cipher_similarity.csv')
+    ap.add_argument('--csv',default=str(DATA_DIR / 'z13_long_cipher_similarity.csv'))
     ap.add_argument('--both-lengths',action='store_true',help='test both 340 and 408 characters')
     ap.add_argument('--transposed',action='store_true',help='apply simple period-19 columnar proxy; not full Z340')
     args=ap.parse_args()

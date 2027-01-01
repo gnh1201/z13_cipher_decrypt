@@ -2,6 +2,8 @@
 import argparse,csv,itertools,math,re
 from collections import Counter,defaultdict
 from pathlib import Path
+REPO_ROOT=Path(__file__).resolve().parent.parent
+DATA_DIR=REPO_ROOT/'data'
 CIPHER=['A','E','N','⊕','⊗','K','⊗','M','⊗','⊥','N','A','M']
 SYMBOLS=list(dict.fromkeys(CIPHER)); END='\0'
 def clean(s): return ''.join(c for c in str(s).upper() if 'A'<=c<='Z')
@@ -56,7 +58,7 @@ def main():
  ap=argparse.ArgumentParser(description='Search Z13 four-symbol-merge hypotheses against Census name CSVs.')
  ap.add_argument('--first-names',default='Names2020_FirstNames_Sex(Sheet1).csv')
  ap.add_argument('--last-names',default='Names2020_LastNames_RaceHispanic(Sheet1).csv')
- ap.add_argument('--output-prefix',default='01_z13_census_quad')
+ ap.add_argument('--output-prefix',default=str(DATA_DIR/'01_z13_census_quad'))
  args=ap.parse_args()
  firsts=read_counts(args.first_names,'FIRST NAME')
  lasts=read_counts(args.last_names,'LAST NAME')

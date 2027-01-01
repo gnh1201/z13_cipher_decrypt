@@ -10,18 +10,23 @@ The same homophonic set is recovered as the union of one-to-one matches over
 every set partition of the 8 distinct cipher symbols (Bell(8) = 4,140), using
 the same exact-pattern trie matching as 01/02/03/05.
 
-Expected input files in the current directory:
+Expected Census input files in the current working directory:
   Names2020_FirstNames_Sex(Sheet1).csv
   Names2020_LastNames_RaceHispanic(Sheet1).csv
 
+Default outputs are written under the repository data/ directory.
+
 Usage:
-  python 06_z13_homophonic_search.py
-  python 06_z13_homophonic_search.py --first-names first.csv --last-names last.csv
+  python scripts/06_z13_homophonic_search.py
+  python scripts/06_z13_homophonic_search.py --first-names first.csv --last-names last.csv
 """
 import argparse
 import csv
 from collections import Counter, defaultdict
 from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+DATA_DIR = REPO_ROOT / 'data'
 
 CIPHER = ['A', 'E', 'N', '⊕', '⊗', 'K', '⊗', 'M', '⊗', '⊥', 'N', 'A', 'M']
 SYMBOLS = list(dict.fromkeys(CIPHER))
@@ -290,7 +295,7 @@ def main():
         '--first-names', default='Names2020_FirstNames_Sex(Sheet1).csv')
     parser.add_argument(
         '--last-names', default='Names2020_LastNames_RaceHispanic(Sheet1).csv')
-    parser.add_argument('--output-prefix', default='06_z13_homophonic')
+    parser.add_argument('--output-prefix', default=str(DATA_DIR / '06_z13_homophonic'))
     args = parser.parse_args()
 
     firsts = read_counts(args.first_names, 'FIRST NAME')

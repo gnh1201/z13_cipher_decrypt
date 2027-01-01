@@ -1,22 +1,29 @@
 #!/usr/bin/env python3
-"""Search Z13 3+2 symbol-merge hypotheses against the 2020 US Census name CSVs.
+"""Search Z13 two-symbol-merge hypotheses against the 2020 US Census name CSVs.
 
-A hypothesis merges one group of three cipher-symbol classes and a disjoint
-group of two classes. The two merged groups remain distinct from each other.
+Choose two distinct cipher-symbol classes and treat them as one shared class.
+Every unselected class remains distinct. There are C(8,2) = 28 hypotheses.
+The matching rule is the same exact 13-position canonical equality pattern used
+by scripts/01_z13_quad_merge_search.py.
 
-Expected input files in the current directory:
+Expected Census input files in the current working directory:
   Names2020_FirstNames_Sex(Sheet1).csv
   Names2020_LastNames_RaceHispanic(Sheet1).csv
 
+Default outputs are written under the repository data/ directory.
+
 Usage:
-  python 02_z13_32_validation.py
-  python 02_z13_32_validation.py --first-names first.csv --last-names last.csv
+  python scripts/05_z13_2merge_search.py
+  python scripts/05_z13_2merge_search.py --first-names first.csv --last-names last.csv
 """
 import argparse
 import csv
 import itertools
 from collections import Counter, defaultdict
 from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+DATA_DIR = REPO_ROOT / 'data'
 
 CIPHER = ['A', 'E', 'N', '⊕', '⊗', 'K', '⊗', 'M', '⊗', '⊥', 'N', 'A', 'M']
 SYMBOLS = list(dict.fromkeys(CIPHER))
@@ -108,28 +115,11 @@ def walk(node, target, position, mapping, used, found):
         del mapping[cipher_class]
 
 
-def build_hypotheses():
-    # C(8,3) * C(5,2) = 560 disjoint triple+pair hypotheses.
-    for triple in itertools.combinations(SYMBOLS, 3):
-        remaining = [symbol for symbol in SYMBOLS if symbol not in triple]
-        for pair in itertools.combinations(remaining, 2):
-            triple_base, pair_base = triple[0], pair[0]
-            triple_set, pair_set = set(triple), set(pair)
-            transformed = [
-                triple_base if symbol in triple_set
-                else pair_base if symbol in pair_set
-                else symbol
-                for symbol in CIPHER
-            ]
-            label = '='.join(triple) + ' / ' + '='.join(pair)
-            yield label, canonical(transformed)
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--first-names', default='Names2020_FirstNames_Sex(Sheet1).csv')
     parser.add_argument('--last-names', default='Names2020_LastNames_RaceHispanic(Sheet1).csv')
-    parser.add_argument('--output-prefix', default='02_z13_32')
+    parser.add_argument('--output-prefix', default=str(DATA_DIR / '05_z13_2merge'))
     args = parser.parse_args()
 
     firsts = read_counts(args.first_names, 'FIRST NAME')
@@ -141,8 +131,9 @@ def main():
     tries = {length: make_trie(group) for length, group in surnames_by_length.items()}
 
     match_rows, summary_rows = [], []
-    hypotheses = list(build_hypotheses())
-    for label, pattern in hypotheses:
+    for pair in itertools.combinations(SYMBOLS, 2):
+        base, merged = pair[0], set(pair)
+        pattern = canonical([base if symbol in merged else symbol for symbol in CIPHER])
         hits = {}
         for first_length in range(1, 13):
             trie = tries.get(13 - first_length)
@@ -165,8 +156,12 @@ def main():
              for (first, last), (fc, lc) in hits.items()),
             reverse=True,
         )
+        label = '='.join(pair)
         summary_rows.append({
-            'hypothesis': label, 'pattern': pattern, 'match_count': len(scored)
+            'hypothesis': label,
+            'merged_symbols': label,
+            'pattern': pattern,
+            'match_count': len(scored),
         })
         for rank, (proxy, first, last, fc, lc) in enumerate(scored, 1):
             match_rows.append({
@@ -182,9 +177,10 @@ def main():
 
     summary_path = Path(f'{args.output_prefix}_hypothesis_summary.csv')
     matches_path = Path(f'{args.output_prefix}_name_matches.csv')
-    with summary_path.open('w', newline='', encoding='utf-8-sig') as stream:
+    with summary_path.open('w', newline='', encoding='utf-8') as stream:
         writer = csv.DictWriter(
-            stream, fieldnames=['hypothesis', 'pattern', 'match_count'])
+            stream, fieldnames=['hypothesis', 'merged_symbols', 'pattern', 'match_count'],
+            lineterminator='\n')
         writer.writeheader()
         writer.writerows(summary_rows)
     fields = [
@@ -192,8 +188,8 @@ def main():
         'surname', 'first_count', 'surname_count',
         'marginal_count_product_proxy',
     ]
-    with matches_path.open('w', newline='', encoding='utf-8-sig') as stream:
-        writer = csv.DictWriter(stream, fieldnames=fields)
+    with matches_path.open('w', newline='', encoding='utf-8') as stream:
+        writer = csv.DictWriter(stream, fieldnames=fields, lineterminator='\n')
         writer.writeheader()
         writer.writerows(match_rows)
 
@@ -201,7 +197,7 @@ def main():
     matched_hypotheses = sum(row['match_count'] > 0 for row in summary_rows)
     print(f'First-name entries: {len(firsts):,}')
     print(f'Surname entries: {len(lasts):,}')
-    print(f'Hypotheses: {len(hypotheses):,} (expected 560)')
+    print(f'Hypotheses: {len(summary_rows):,} (expected 28)')
     print(f'Matched hypotheses: {matched_hypotheses:,}')
     print(f'Matching rows: {len(match_rows):,}')
     print(f'Unique name pairs: {len(unique_pairs):,}')

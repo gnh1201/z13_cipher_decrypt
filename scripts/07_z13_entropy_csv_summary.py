@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Summarize H3 figures from 04_z13_repository_name_entropy.csv.
+"""Summarize H3 figures from data/04_z13_repository_name_entropy.csv.
 
 The per-candidate file records 120 candidates from the 340-character
 simulation, with 200 trials per candidate. This script does not rerun that
@@ -14,8 +14,8 @@ simulation. It reads the committed CSV and reports:
 - a reconstruction of the stored *_BH_q columns
 
 Usage:
-  python 07_z13_entropy_csv_summary.py
-  python 07_z13_entropy_csv_summary.py --csv 04_z13_repository_name_entropy.csv
+  python scripts/07_z13_entropy_csv_summary.py
+  python scripts/07_z13_entropy_csv_summary.py --csv data/04_z13_repository_name_entropy.csv
 """
 import argparse
 import csv
@@ -24,7 +24,10 @@ import statistics
 from collections import Counter
 from pathlib import Path
 
-# Published Z340 ciphertext transcription used by 04_z13_long_cipher_similarity.py.
+REPO_ROOT = Path(__file__).resolve().parent.parent
+DATA_DIR = REPO_ROOT / 'data'
+
+# Published Z340 ciphertext transcription used by scripts/04_z13_long_cipher_similarity.py.
 Z340 = ''.join('''HER>pl^VPk|1LTG2d
 Np+B(#O%DWY.<*Kf)
 By:cM+UZGW()L#zHJ
@@ -85,7 +88,7 @@ def sampling_error(row):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        '--csv', default='04_z13_repository_name_entropy.csv')
+        '--csv', default=str(DATA_DIR / '04_z13_repository_name_entropy.csv'))
     args = parser.parse_args()
 
     path = Path(args.csv)
