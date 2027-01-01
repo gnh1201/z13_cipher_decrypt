@@ -392,7 +392,7 @@ For primary-source government material, consult:
 
 ## 9. Repository files
 
-The repository contains the four-symbol-merge experiment and the additional 3+2 results:
+The repository contains the four-symbol-merge, 3+2, and 2+2+2 experiments:
 
 - `01_z13_quad_merge_search.py` — four-symbol-merge search script
 - `02_z13_32_validation.py` — 3+2 hypothesis generation and exact-pattern validation script
@@ -400,10 +400,12 @@ The repository contains the four-symbol-merge experiment and the additional 3+2 
 - `01_z13_census_quad_name_matches.csv` — four-symbol-merge matching rows
 - `02_z13_32_name_matches.csv` — all 74 matching rows from the 3+2 experiment
 - `02_z13_32_hypothesis_summary_matched.csv` — the 24 hypotheses with at least one match in the 3+2 experiment
+- `03_z13_222_validation.py` — 2+2+2 hypothesis generation and exact-pattern validation script
+- `03_z13_222_name_matches.csv` — matching rows from the 2+2+2 experiment
 
-The 3+2 matching file records the hypothesis, canonical pattern, rank within the hypothesis, first name, surname, separate Census frequency counts, and the marginal-count product proxy. The summary file records each matching hypothesis, its canonical pattern, and its number of matching rows.
+The 3+2 matching file records the hypothesis, canonical pattern, rank within the hypothesis, first name, surname, separate Census frequency counts, and the marginal-count product proxy. The summary file records each matching hypothesis, its canonical pattern, and its number of matching rows. The 2+2+2 script enumerates 420 hypotheses by selecting six of the eight cipher-symbol classes and partitioning them into three disjoint pairs. Its matching CSV records the hypothesis, canonical pattern, candidate names, separate Census frequency counts, and the marginal-count product proxy.
 
-Run the 3+2 validation script from a directory containing the two Census CSV input files with `python 02_z13_32_validation.py`. Optional `--first-names`, `--last-names`, and `--output-prefix` arguments allow custom paths. The script writes the complete hypothesis summary and matching rows. The Census input datasets are not included in this repository.
+Run the 3+2 validation script from a directory containing the two Census CSV input files with `python 02_z13_32_validation.py`. Run the 2+2+2 validation with `python 03_z13_222_validation.py`. Both scripts accept optional `--first-names`, `--last-names`, and `--output-prefix` arguments. Each script writes a hypothesis summary and matching rows. The Census input datasets are not included in this repository.
 
 Suggested next steps:
 
