@@ -337,10 +337,10 @@ To identify possible overlaps with previously published Z13 candidates, we compa
 | HANASH | `SHAHARA HANASH` | 3+2 | Similar spelling to HABASH proposals above |
 | HANASH | `SHANAYA HANASH`, `SHAWANA HANASH` | 2+2+2 | Similar spelling to HABASH proposals above |
 | HADASH | `SHARADA HADASH`, `SHADAYA HADASH` | 2+2+2 | Similar spelling to HABASH proposals above |
-| MANANGAN | `ANGLA MANANGAN`, `ANGIA MANANGAN` | 3+2 | `NANNANLA` (Matthew Dominik; [Zenodo record 19104092](https://zenodo.org/records/19104092)) |
+| MANANGAN | `ANGLA MANANGAN`, `ANGIA MANANGAN` | 3+2 | `NANNANLA` (Matthew Dominik) |
 | MANANTAN | `ANTIA MANANTAN`, `ANTHA MANANTAN` | 3+2 | `NANNANLA` (Matthew Dominik; [Zenodo record 19104092](https://zenodo.org/records/19104092)) |
 | MANANTAN | `ATTIA MANANTAN` | 2+2+2 | Same proposal above |
-| VANARMAN | `AAMNA VANARMAN` | 3+2 | `AIMNOTONORMAN` (Matthew Dominik; [Zenodo record 22818582](https://zenodo.org/records/22818582)) |
+| VANARMAN | `AAMNA VANARMAN` | 3+2 | `AIMNOTONORMAN` (Matthew Dominik) |
 
 The exact surname overlaps are **HABASH** and **HARRAH**. `REZENDEZ` is a spelling-similar result to the previously discussed `RESENDES` candidate, not an exact surname overlap. **HANASH** and **HADASH** are spelling variants resembling **HABASH**, rather than exact surname matches. For HARRAH, our search returned three first-name variants across two configurations: `AIRIANA` in 2+2+2, and `AARIANA` and `ARRIANA` in 3+2. The previously published candidate is `ADRIAN A HARRAH`; none of our complete names is an exact match.
 
