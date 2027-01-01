@@ -4,6 +4,8 @@
 
 > **Status: exploratory / unsolved.** This repository records a pattern-matching experiment on the Zodiac Killer's 13-symbol cipher (Z13). It does not claim to decrypt the cipher, identify a person, or establish anyone's involvement in the case.
 
+> **Related Z32 research:** The same structural analysis approach has also been applied to the 32-symbol Zodiac cipher (Z32), including Binary-Flip analysis, repeated 12-bit patterns, and cross-block symbol relationships. See the [Z32 Structural Analysis](Z32.md) page and [GitHub Issue #4](https://github.com/gnh1201/z13_cipher_decrypt/issues/4) for the discussion.
+
 ## Research question
 
 This experiment asks whether a 13-character string formed from a first name and surname can share Z13's repeated-symbol pattern when selected groups of visually distinct cipher symbols are treated as equivalent.
