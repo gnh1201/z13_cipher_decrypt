@@ -5,13 +5,22 @@ Select six of the eight cipher-symbol classes and partition them into three
 disjoint pairs. Each pair is merged into a separate equivalence class. The
 remaining two classes stay distinct. There are C(8,6)*15 = 420 hypotheses.
 
+Expected Census input files in the current working directory:
+  Names2020_FirstNames_Sex(Sheet1).csv
+  Names2020_LastNames_RaceHispanic(Sheet1).csv
+
+Default outputs are written under the repository data/ directory.
+
 Usage:
-  python 03_z13_222_validation.py
-  python 03_z13_222_validation.py --first-names first.csv --last-names last.csv
+  python scripts/03_z13_222_validation.py
+  python scripts/03_z13_222_validation.py --first-names first.csv --last-names last.csv
 """
 import argparse, csv, itertools
 from collections import Counter, defaultdict
 from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+DATA_DIR = REPO_ROOT / 'data'
 
 CIPHER = ['A','E','N','⊕','⊗','K','⊗','M','⊗','⊥','N','A','M']
 SYMBOLS = list(dict.fromkeys(CIPHER))
@@ -118,7 +127,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--first-names', default='Names2020_FirstNames_Sex(Sheet1).csv')
     ap.add_argument('--last-names', default='Names2020_LastNames_RaceHispanic(Sheet1).csv')
-    ap.add_argument('--output-prefix', default='03_z13_222')
+    ap.add_argument('--output-prefix', default=str(DATA_DIR / '03_z13_222'))
     args = ap.parse_args()
     firsts = read_counts(args.first_names, 'FIRST NAME')
     lasts = read_counts(args.last_names, 'LAST NAME')
