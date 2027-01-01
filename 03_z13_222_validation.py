@@ -135,16 +135,20 @@ def main():
     prefix = args.output_prefix
     summary_fields = ['hypothesis','pattern','match_count']
     summary_path = f'{prefix}_hypothesis_summary.csv'
-    # utf-8-sig matches the 01 summary CSVs and keeps the ⊕/⊗/⊥ labels intact.
-    with open(summary_path,'w',newline='',encoding='utf-8-sig') as f:
-        w=csv.DictWriter(f,fieldnames=summary_fields)
+    # Match the repository 03 CSVs: UTF-8 without BOM, LF line endings.
+    with open(summary_path,'w',newline='',encoding='utf-8') as f:
+        w=csv.DictWriter(f,fieldnames=summary_fields,lineterminator='\n')
         w.writeheader(); w.writerows(summary)
+    # The committed summary follows main's convention of no trailing newline.
+    summary_bytes = Path(summary_path).read_bytes()
+    if summary_bytes.endswith(b'\n'):
+        Path(summary_path).write_bytes(summary_bytes[:-1])
     fields=['hypothesis','pattern','rank_within_hypothesis','first_name','surname',
             'first_count','surname_count','marginal_count_product_proxy']
-    with open(f'{prefix}_name_matches.csv','w',newline='',encoding='utf-8-sig') as f:
-        w=csv.DictWriter(f,fieldnames=fields); w.writeheader(); w.writerows(matches)
+    with open(f'{prefix}_name_matches.csv','w',newline='',encoding='utf-8') as f:
+        w=csv.DictWriter(f,fieldnames=fields,lineterminator='\n'); w.writeheader(); w.writerows(matches)
     # Re-read with the first line as a header so no hypothesis is counted as a column name.
-    with open(summary_path,encoding='utf-8-sig',newline='') as f:
+    with open(summary_path,encoding='utf-8',newline='') as f:
         reader = csv.DictReader(f)
         if reader.fieldnames != summary_fields:
             raise SystemExit(f'Unexpected summary header: {reader.fieldnames}')

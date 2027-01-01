@@ -1,4 +1,4 @@
-﻿hypothesis,pattern,rank_within_hypothesis,first_name,surname,first_count,surname_count,marginal_count_product_proxy
+hypothesis,pattern,rank_within_hypothesis,first_name,surname,first_count,surname_count,marginal_count_product_proxy
 A=⊕ ; E=N ; ⊗=⊥,ABBACDCECCBAE,1,ILLIANA,MAALIM,1591,114,181374
 A=⊗ ; E=N ; ⊕=⊥,ABBCADAEACBAE,1,ALLIANA,SAILAS,612,201,123012
 A=⊗ ; E=⊕ ; N=⊥,ABCBADAEACCAE,1,AIRIANA,HARRAH,454,2227,1011058

@@ -1,4 +1,4 @@
-﻿hypothesis,pattern,match_count
+hypothesis,pattern,match_count
 A=E ; N=⊕ ; ⊗=K,AABBCCCDCEBAD,0
 A=E ; N=⊗ ; ⊕=K,AABCBCBDBEBAD,0
 A=E ; N=K ; ⊕=⊗,AABCCBCDCEBAD,0
