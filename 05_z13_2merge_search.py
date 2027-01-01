@@ -11,8 +11,8 @@ Expected input files in the current directory:
   Names2020_LastNames_RaceHispanic(Sheet1).csv
 
 Usage:
-  python 00_z13_2merge_search.py
-  python 00_z13_2merge_search.py --first-names first.csv --last-names last.csv
+  python 05_z13_2merge_search.py
+  python 05_z13_2merge_search.py --first-names first.csv --last-names last.csv
 """
 import argparse
 import csv
@@ -114,7 +114,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--first-names', default='Names2020_FirstNames_Sex(Sheet1).csv')
     parser.add_argument('--last-names', default='Names2020_LastNames_RaceHispanic(Sheet1).csv')
-    parser.add_argument('--output-prefix', default='00_z13_2merge')
+    parser.add_argument('--output-prefix', default='05_z13_2merge')
     args = parser.parse_args()
 
     firsts = read_counts(args.first_names, 'FIRST NAME')

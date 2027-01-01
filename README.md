@@ -495,9 +495,6 @@ The directory entries are based on searchable historical transcriptions; the ori
 
 The repository contains the two-symbol-merge, four-symbol-merge, 3+2, and 2+2+2 experiments:
 
-- `00_z13_2merge_search.py` — two-symbol-merge search script
-- `00_z13_2merge_hypothesis_summary.csv` — two-symbol-merge hypothesis summary
-- `00_z13_2merge_name_matches.csv` — all 207 matching rows from the two-symbol-merge experiment
 - `01_z13_quad_merge_search.py` — four-symbol-merge search script
 - `02_z13_32_validation.py` — 3+2 hypothesis generation and exact-pattern validation script
 - `01_z13_census_quad_hypothesis_summary.csv` — four-symbol-merge hypothesis summary
@@ -510,16 +507,19 @@ The repository contains the two-symbol-merge, four-symbol-merge, 3+2, and 2+2+2 
 - `04_z13_long_cipher_similarity.py` — Monte Carlo entropy comparison script used for the no-candidate baseline
 - `04_z13_repository_name_entropy.csv` — candidate-level entropy results from the 340-character simulation used for the Z340 comparison, including H2, H3, and H4 metrics and statistical comparison fields.
 - `04_z13_repository_name_entropy_408.csv` — candidate-level entropy results from the 408-character simulation used for the Z408 comparison, including H2, H3, and H4 metrics and statistical comparison fields.
+- `05_z13_2merge_search.py` — two-symbol-merge search script
+- `05_z13_2merge_hypothesis_summary.csv` — two-symbol-merge hypothesis summary
+- `05_z13_2merge_name_matches.csv` — all 207 matching rows from the two-symbol-merge experiment
 
 The 3+2 matching file records the hypothesis, canonical pattern, rank within the hypothesis, first name, surname, separate Census frequency counts, and the marginal-count product proxy. The summary file records each matching hypothesis, its canonical pattern, and its number of matching rows. The 2+2+2 script enumerates 420 hypotheses by selecting six of the eight cipher-symbol classes and partitioning them into three disjoint pairs. It writes the summary CSV with a header row and then reads that file back with the first line treated as a header, so the 420 count is the number of data rows only. Its matching CSV records the hypothesis, canonical pattern, candidate names, separate Census frequency counts, and the marginal-count product proxy. The 2+2+2 experiment produced 24 hypotheses with at least one match and 44 matching rows.
 
 Run the search scripts from a directory containing the two Census CSV input files:
 
 ```bash
-python 00_z13_2merge_search.py
 python 01_z13_quad_merge_search.py
 python 02_z13_32_validation.py
 python 03_z13_222_validation.py
+python 05_z13_2merge_search.py
 ```
 
 These scripts accept optional `--first-names`, `--last-names`, and `--output-prefix` arguments. Each script writes a hypothesis summary and matching rows. The Census input datasets are not included in this repository.
