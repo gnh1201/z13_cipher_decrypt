@@ -340,7 +340,7 @@ To identify possible overlaps with previously published Z13 candidates, we compa
 | MANANGAN | `ANGLA MANANGAN`, `ANGIA MANANGAN` | 3+2 | `NANNANLA` (Matthew Dominik) |
 | MAHANNAH | `AANYA MAHANNAH`, `ANNIA MAHANNAH`, `ANNYA MAHANNAH`, `AUNNA MAHANNAH` | 3+2 | Same proposal above |
 | MAHANNAH | `AHNYA MAHANNAH` | 2+2+2 | Same proposal above |
-| MANANTAN | `ANTIA MANANTAN`, `ANTHA MANANTAN` | 3+2 | `NANNANLA` (Matthew Dominik) |
+| MANANTAN | `ANTIA MANANTAN`, `ANTHA MANANTAN` | 3+2 | Same proposal above |
 | MANANTAN | `ATTIA MANANTAN` | 2+2+2 | Same proposal above |
 | VANARMAN | `AAMNA VANARMAN` | 3+2 | `AIMNOTONORMAN` (Matthew Dominik) |
 
