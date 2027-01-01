@@ -276,21 +276,13 @@ This is an interpretation of the observed candidate-generation behavior, not pro
 
 #### Comparing the outer regions
 
-The two outer regions should not be treated as related merely because their symbols occupy corresponding positions. The comparison is based instead on the recurrence behavior of symbols across the regions.
+The two outer regions should not be treated as related merely because their symbols occupy corresponding positions. The comparison is instead based on recurring symbols across the regions, particularly patterns involving symbols such as `A` and `E`.
 
-When the outer regions are examined together, the reappearance of symbols and the repeated-symbol tendencies associated with symbols such as `A` and `E` suggest that their structures may be interdependent. Based on this observation, I expected that reducing the structural complexity of one outer region would also help reduce the complexity of the other.
+These recurring-symbol relationships suggest that the structures of the two regions may be interdependent. I therefore expected that reducing the structural complexity of one region would also help simplify the other. Under this hypothesis, the regions provide mutual constraints rather than forming two independent substitution problems.
 
-Under this hypothesis, the two regions are not separate substitution problems to be solved independently. Their recurring-symbol relationships may provide shared constraints: identifying and simplifying a pattern in one region could narrow the possible interpretations of the other at the same time. The expectation was therefore that progress in resolving either outer region would contribute to resolving both, rather than requiring two independent solutions.
+While examining the cipher in an effort to further investigate and strengthen existing research, I independently noticed a structural pattern that has a conceptual connection to Matthew Brian Dominik's [*A Falsification-Driven Structural Reconstruction of the Zodiac Z13 Cipher* (2026)](https://zenodo.org/records/22818582). Dominik's work uses repeated-symbol equality relationships to propagate constraints from predefined plaintext anchors. The observation described here emerged separately, without relying on that method: it focuses on whether recurring-symbol patterns between the two outer regions can constrain and simplify each other.
 
-This perspective also has a conceptual similarity to Matthew Brian Dominik's constraint-propagation approach in [*A Falsification-Driven Structural Reconstruction of the Zodiac Z13 Cipher* (2026)](https://zenodo.org/records/22818582). Both approaches recognize that repeated ciphertext symbols establish equality constraints through which an interpretation at one position can propagate to other positions, reducing the range of possible interpretations.
-
-Dominik's approach begins with specific plaintext anchors, `NOT` at positions 4–6 and `MAN` at positions 11–13. The fixed equality relationships between repeated ciphertext symbols are then used to propagate those anchors to other positions, mechanically producing additional character constraints. In this approach, propagation is driven by the selected anchors together with the ciphertext's equality structure.
-
-The approach explored here starts from a different observation. Rather than beginning with predefined plaintext anchors, it examines recurring-symbol relationships between the two outer regions themselves. Its central expectation is that these relationships create mutual structural constraints: reducing the complexity of one outer region should also help reduce the complexity of the other. It therefore investigates bidirectional constraint propagation between regions, rather than primarily propagating predefined character assignments across individual positions.
-
-The common ground is the use of repeated-symbol relationships as structural constraints rather than treating each ciphertext position as an isolated element. The distinction lies in the direction and purpose of propagation: Dominik's approach uses established anchors to derive positional constraints, whereas this approach investigates whether the two outer regions can constrain and simplify each other through their recurring-symbol patterns. This comparison describes a methodological similarity, not an established equivalence between the two approaches.
-
-This is a hypothesis about how the two regions may constrain one another. It does not establish that recurring ciphertext symbols necessarily represent the same plaintext character, nor does it demonstrate a specific encoding mechanism. Further testing should determine whether simplifying one region consistently produces useful constraints that reduce the complexity of the other.
+This is a hypothesis about structural interdependence, not proof that recurring ciphertext symbols necessarily represent the same plaintext character or that a specific encoding mechanism is involved. Further testing is needed to determine whether simplifying one region consistently reduces the complexity of the other.
 
 #### Comparing Possible Encoding Mechanisms
 
