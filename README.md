@@ -278,11 +278,11 @@ This is an interpretation of the observed candidate-generation behavior, not pro
 
 The two outer regions should not be treated as related merely because their symbols occupy corresponding positions. The comparison is based instead on the recurrence behavior of symbols across the regions.
 
-When the outer regions are examined together, the reappearance of symbols and the repeated-symbol tendencies associated with symbols such as `A` and `E` suggest that their structures may be interdependent. This leads to the working hypothesis that resolving the structural complexity of one outer region could also constrain, and potentially resolve, the complexity of the other.
+When the outer regions are examined together, the reappearance of symbols and the repeated-symbol tendencies associated with symbols such as `A` and `E` suggest that their structures may be interdependent. Based on this observation, I expected that reducing the structural complexity of one outer region would also help reduce the complexity of the other.
 
-Under this hypothesis, the two regions are not separate substitution problems to be solved independently. Their repeated-symbol relationships may provide shared constraints: a consistent explanation for the recurrence pattern in one region could reduce the possible interpretations of the other. The apparent relationship is therefore structural, rather than a simple positional pairing of symbols.
+Under this hypothesis, the two regions are not separate substitution problems to be solved independently. Their recurring-symbol relationships may provide shared constraints: identifying and simplifying a pattern in one region could narrow the possible interpretations of the other at the same time. The expectation was therefore that progress in resolving either outer region would contribute to resolving both, rather than requiring two independent solutions.
 
-This is a hypothesis about how the two regions may constrain one another. It does not establish that recurring ciphertext symbols necessarily represent the same plaintext character, nor does it yet demonstrate a specific encoding mechanism. Further testing should identify whether a proposed solution for one region produces a consistent and independently useful constraint on the other.
+This is a hypothesis about how the two regions may constrain one another. It does not establish that recurring ciphertext symbols necessarily represent the same plaintext character, nor does it demonstrate a specific encoding mechanism. Further testing should determine whether simplifying one region consistently produces useful constraints that reduce the complexity of the other.
 
 #### Comparing Possible Encoding Mechanisms
 
