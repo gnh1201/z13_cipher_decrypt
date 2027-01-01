@@ -194,7 +194,7 @@ The states are displayed in the order in which their corresponding symbols first
 
 The resulting state sequence shows how each symbol changes its corresponding binary state as the ciphertext progresses.
 
-This representation is a bookkeeping model of symbol occurrences. It does not, by itself, demonstrate that the original cipher uses a binary state machine.
+The binary flip is used here solely as the simplest possible state-machine model for observing how symbol states change as each symbol occurs. It is applied independently of any assumption about the cipher's encryption method. The binary values are just a convenient way to represent toggling states; they do not imply that the original cipher uses binary encoding, binary arithmetic, or a binary state machine.
 
 ### 5.3. Transition Counts: Measuring Symbol Activity
 
