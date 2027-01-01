@@ -1,5 +1,7 @@
 # Z13 Cipher Pattern Research
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25859724.svg)](https://doi.org/10.5281/zenodo.25859724)
+
 > **Status: exploratory / unsolved.** This repository records a pattern-matching experiment on the Zodiac Killer's 13-symbol cipher (Z13). It does not claim to decrypt the cipher, identify a person, or establish anyone's involvement in the case.
 
 ## Research question
