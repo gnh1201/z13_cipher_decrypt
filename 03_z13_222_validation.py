@@ -133,15 +133,29 @@ def main():
                 'first_count':fc,'surname_count':lc,
                 'marginal_count_product_proxy':proxy})
     prefix = args.output_prefix
-    with open(f'{prefix}_hypothesis_summary.csv','w',newline='',encoding='utf-8-sig') as f:
-        w=csv.DictWriter(f,fieldnames=['hypothesis','pattern','match_count'])
+    summary_fields = ['hypothesis','pattern','match_count']
+    summary_path = f'{prefix}_hypothesis_summary.csv'
+    # utf-8-sig matches the 01 summary CSVs and keeps the ⊕/⊗/⊥ labels intact.
+    with open(summary_path,'w',newline='',encoding='utf-8-sig') as f:
+        w=csv.DictWriter(f,fieldnames=summary_fields)
         w.writeheader(); w.writerows(summary)
     fields=['hypothesis','pattern','rank_within_hypothesis','first_name','surname',
             'first_count','surname_count','marginal_count_product_proxy']
     with open(f'{prefix}_name_matches.csv','w',newline='',encoding='utf-8-sig') as f:
         w=csv.DictWriter(f,fieldnames=fields); w.writeheader(); w.writerows(matches)
+    # Re-read with the first line as a header so no hypothesis is counted as a column name.
+    with open(summary_path,encoding='utf-8-sig',newline='') as f:
+        reader = csv.DictReader(f)
+        if reader.fieldnames != summary_fields:
+            raise SystemExit(f'Unexpected summary header: {reader.fieldnames}')
+        written_summary = list(reader)
+    if len(written_summary) != 420:
+        raise SystemExit(
+            f'Summary data rows: {len(written_summary)} (expected 420; the header is not a data row)'
+        )
     print(f'Hypotheses: {len(hypotheses)} (expected 420)')
-    print(f'Matched hypotheses: {sum(x["match_count"] > 0 for x in summary)}')
+    print(f'Summary data rows: {len(written_summary)} (header not counted)')
+    print(f'Matched hypotheses: {sum(int(x["match_count"]) > 0 for x in written_summary)}')
     print(f'Matching rows: {len(matches)}')
     print(f'Unique name pairs: {len({(x["first_name"],x["surname"]) for x in matches})}')
     print(f'Wrote {prefix}_hypothesis_summary.csv and {prefix}_name_matches.csv')

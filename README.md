@@ -506,12 +506,12 @@ The repository contains the two-symbol-merge, four-symbol-merge, 3+2, and 2+2+2 
 - `02_z13_32_hypothesis_summary_matched.csv` — the 24 hypotheses with at least one match in the 3+2 experiment
 - `03_z13_222_validation.py` — 2+2+2 hypothesis generation and exact-pattern validation script
 - `03_z13_222_name_matches.csv` — all 44 matching rows from the 2+2+2 experiment
-- `03_z13_222_hypothesis_summary.csv` — all 420 normalization hypotheses, including hypotheses with no matching names
+- `03_z13_222_hypothesis_summary.csv` — one header row (`hypothesis,pattern,match_count`) plus 420 data rows, one for each normalization hypothesis, including hypotheses with no matching names. The header is not a data row and is not counted in the 420.
 - `04_z13_long_cipher_similarity.py` — Monte Carlo entropy comparison script used for the no-candidate baseline
 - `04_z13_repository_name_entropy.csv` — candidate-level entropy results from the 340-character simulation used for the Z340 comparison, including H2, H3, and H4 metrics and statistical comparison fields.
 - `04_z13_repository_name_entropy_408.csv` — candidate-level entropy results from the 408-character simulation used for the Z408 comparison, including H2, H3, and H4 metrics and statistical comparison fields.
 
-The 3+2 matching file records the hypothesis, canonical pattern, rank within the hypothesis, first name, surname, separate Census frequency counts, and the marginal-count product proxy. The summary file records each matching hypothesis, its canonical pattern, and its number of matching rows. The 2+2+2 script enumerates 420 hypotheses by selecting six of the eight cipher-symbol classes and partitioning them into three disjoint pairs. Its matching CSV records the hypothesis, canonical pattern, candidate names, separate Census frequency counts, and the marginal-count product proxy. The 2+2+2 experiment produced 24 hypotheses with at least one match and 44 matching rows.
+The 3+2 matching file records the hypothesis, canonical pattern, rank within the hypothesis, first name, surname, separate Census frequency counts, and the marginal-count product proxy. The summary file records each matching hypothesis, its canonical pattern, and its number of matching rows. The 2+2+2 script enumerates 420 hypotheses by selecting six of the eight cipher-symbol classes and partitioning them into three disjoint pairs. It writes the summary CSV with a header row and then reads that file back with the first line treated as a header, so the 420 count is the number of data rows only. Its matching CSV records the hypothesis, canonical pattern, candidate names, separate Census frequency counts, and the marginal-count product proxy. The 2+2+2 experiment produced 24 hypotheses with at least one match and 44 matching rows.
 
 Run the search scripts from a directory containing the two Census CSV input files:
 
