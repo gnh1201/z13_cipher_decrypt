@@ -526,16 +526,16 @@ These scripts accept optional `--first-names`, `--last-names`, and `--output-pre
 
 ### Reproducibility
 
-The Census source files and the CSV exports used for the reported runs have these SHA-256 hashes:
+The official Census XLSX source files have these SHA-256 hashes:
 
 | File | SHA-256 |
 |---|---|
 | `Names2020_FirstNames_Sex.xlsx` | `b763374b9b0ea4a9496f8563721312e8572e5a45136d34244db9ffba666c3326` |
 | `Names2020_LastNames_RaceHispanic.xlsx` | `2e773c7edd934bb340b09be46e5d991b74a65cd63f547c94f80b6e233db462b3` |
-| `Names2020_FirstNames_Sex(Sheet1).csv` | `b6bc32eb8e34d92d698ba427d4d1ce4d11a0a5318ec9af33ec922ebffc298a6b` |
-| `Names2020_LastNames_RaceHispanic(Sheet1).csv` | `cb541528342a6fdef6d6fb62e1c69b84846da34aaa6ee226303b867a9a1f12dc` |
 
-The CSV hashes identify Sheet1 exports of the Census XLSX files. The no-candidate baseline H3 mean of 8.388302 is reproduced by:
+The search scripts read CSV exports of Sheet1 from those XLSX files, saved under the expected names `Names2020_FirstNames_Sex(Sheet1).csv` and `Names2020_LastNames_RaceHispanic(Sheet1).csv`. Converted CSV hashes are not recorded, because they vary with the conversion tool and settings.
+
+The no-candidate baseline H3 mean of 8.388302 is reproduced by:
 
 ```bash
 python 04_z13_long_cipher_similarity.py --iterations 600 --seed 1301
