@@ -97,6 +97,23 @@ def build_hypotheses():
             label = ' ; '.join('='.join(pair) for pair in pairs)
             yield label, canonical(transformed)
 
+def hypothesis_key(label):
+    # Pair order and symbol order inside a pair do not change the hypothesis.
+    pairs = []
+    for part in label.split(' ; '):
+        left, right = part.split('=')
+        pairs.append(tuple(sorted((left, right))))
+    return tuple(sorted(pairs))
+
+def match_file_label(label):
+    # Main's match list writes each pair in sorted symbol order and sorts the pairs.
+    pairs = []
+    for part in label.split(' ; '):
+        left, right = part.split('=')
+        pairs.append(tuple(sorted((left, right))))
+    pairs.sort(key=lambda pair: pair[0])
+    return ' ; '.join(f'{left}={right}' for left, right in pairs)
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--first-names', default='Names2020_FirstNames_Sex(Sheet1).csv')
@@ -127,11 +144,20 @@ def main():
                         for (first,last),(fc,lc) in hits.items())
         scored.reverse()
         summary.append({'hypothesis':label,'pattern':pattern,'match_count':len(scored)})
-        for rank,(proxy,first,last,fc,lc) in enumerate(scored,1):
-            matches.append({'hypothesis':label,'pattern':pattern,
-                'rank_within_hypothesis':rank,'first_name':first,'surname':last,
+        for proxy,first,last,fc,lc in scored:
+            matches.append({'hypothesis':match_file_label(label),'pattern':pattern,
+                'first_name':first,'surname':last,
                 'first_count':fc,'surname_count':lc,
                 'marginal_count_product_proxy':proxy})
+    # Count matches by an order-insensitive hypothesis key so summary labels can
+    # keep the repository summary's pair order.
+    counts_by_key = Counter(hypothesis_key(row['hypothesis']) for row in matches)
+    for row in summary:
+        row['match_count'] = counts_by_key[hypothesis_key(row['hypothesis'])]
+    matches.sort(key=lambda row: (-row['marginal_count_product_proxy'],
+                                  row['first_name'], row['surname']))
+    for index, row in enumerate(matches):
+        row['index'] = index
     prefix = args.output_prefix
     summary_fields = ['hypothesis','pattern','match_count']
     summary_path = f'{prefix}_hypothesis_summary.csv'
@@ -143,7 +169,7 @@ def main():
     summary_bytes = Path(summary_path).read_bytes()
     if summary_bytes.endswith(b'\n'):
         Path(summary_path).write_bytes(summary_bytes[:-1])
-    fields=['hypothesis','pattern','rank_within_hypothesis','first_name','surname',
+    fields=['index','hypothesis','pattern','first_name','surname',
             'first_count','surname_count','marginal_count_product_proxy']
     with open(f'{prefix}_name_matches.csv','w',newline='',encoding='utf-8') as f:
         w=csv.DictWriter(f,fieldnames=fields,lineterminator='\n'); w.writeheader(); w.writerows(matches)

@@ -182,10 +182,9 @@ def main():
 
     summary_path = Path(f'{args.output_prefix}_hypothesis_summary.csv')
     matches_path = Path(f'{args.output_prefix}_name_matches.csv')
-    with summary_path.open('w', newline='', encoding='utf-8') as stream:
+    with summary_path.open('w', newline='', encoding='utf-8-sig') as stream:
         writer = csv.DictWriter(
-            stream, fieldnames=['hypothesis', 'pattern', 'match_count'],
-            lineterminator='\n')
+            stream, fieldnames=['hypothesis', 'pattern', 'match_count'])
         writer.writeheader()
         writer.writerows(summary_rows)
     fields = [
@@ -193,8 +192,8 @@ def main():
         'surname', 'first_count', 'surname_count',
         'marginal_count_product_proxy',
     ]
-    with matches_path.open('w', newline='', encoding='utf-8') as stream:
-        writer = csv.DictWriter(stream, fieldnames=fields, lineterminator='\n')
+    with matches_path.open('w', newline='', encoding='utf-8-sig') as stream:
+        writer = csv.DictWriter(stream, fieldnames=fields)
         writer.writeheader()
         writer.writerows(match_rows)
 
