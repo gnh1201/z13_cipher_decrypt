@@ -337,12 +337,18 @@ To identify possible overlaps with previously published Z13 candidates, we compa
 | HANASH | `SHAHARA HANASH` | 3+2 | Similar spelling to HABASH proposals above |
 | HANASH | `SHANAYA HANASH`, `SHAWANA HANASH` | 2+2+2 | Similar spelling to HABASH proposals above |
 | HADASH | `SHARADA HADASH`, `SHADAYA HADASH` | 2+2+2 | Similar spelling to HABASH proposals above |
+| MANANGAN | `ANGLA MANANGAN`, `ANGIA MANANGAN` | 3+2 | `NANNANLA` (Matthew Dominik; [Zenodo record 19104092](https://zenodo.org/records/19104092)) |
+| MANANTAN | `ANTIA MANANTAN`, `ANTHA MANANTAN` | 3+2 | `NANNANLA` (Matthew Dominik; [Zenodo record 19104092](https://zenodo.org/records/19104092)) |
+| MANANTAN | `ATTIA MANANTAN` | 2+2+2 | Same proposal above |
+| VANARMAN | `AAMNA VANARMAN` | 3+2 | `AIMNOTONORMAN` (Matthew Dominik; [Zenodo record 22818582](https://zenodo.org/records/22818582)) |
 
 The exact surname overlaps are **HABASH**, **HARRAH**, and **RESENDES**. **HANASH** and **HADASH** are spelling variants resembling **HABASH**, rather than exact surname matches. For HARRAH, our search returned three first-name variants across two configurations: `AIRIANA` in 2+2+2, and `AARIANA` and `ARRIANA` in 3+2. The previously published candidate is `ADRIAN A HARRAH`; none of our complete names is an exact match.
 
+The MANANGAN and MANANTAN rows are approximate surname-level similarities to the previously proposed string `NANNANLA`; the VANARMAN row is an approximate surname-level similarity to `AIMNOTONORMAN`. These are lexical comparisons, not exact candidate matches or evidence that the studies use the same method. The Zenodo record for `NANNANLA` (19104092) identifies itself as replaced by later records, including 22818582; the later 22818582 paper explicitly downgrades the earlier NANNANLA closure-signature claim and withdraws its downstream Z32 angle construction. The `AIMNOTONORMAN` paper presents a different constraint-based candidate and describes its remaining letters as lexical completions, not values uniquely forced by Z13. These qualifications should be considered when comparing the proposals.
+
 These are candidate-string and surname-level overlaps only. The Census first-name and surname tables do not establish that a particular full-name combination belonged to a real person. Nor do these similarities establish any connection to the Zodiac case. Since all configurations analyze the same short cipher, results across them should not be treated as independent evidence.
 
-**References:** [Z13 Solutions – Zodiac Killer Ciphers Wiki](https://zodiackillerciphers.com/wiki/index.php?title=Z13_Solutions) (glurk proposals); [David Oranchak's discussion](https://zodiackillerciphers.com/my-name-is-sarah-the-horse/); [related forum discussion](https://www.tapatalk.com/groups/zodiackillerfr/my-name-is-possible-solution-t1049.html).
+**References:** [Z13 Solutions – Zodiac Killer Ciphers Wiki](https://zodiackillerciphers.com/wiki/index.php?title=Z13_Solutions) (glurk proposals); [David Oranchak's discussion](https://zodiackillerciphers.com/my-name-is-sarah-the-horse/); [related forum discussion](https://www.tapatalk.com/groups/zodiackillerfr/my-name-is-possible-solution-t1049.html). Additional approximate-comparison references: [Dominik, *The Zodiac Z13 and Z32 Ciphers as a Structural Anti-Cipher System* (Zenodo 19104092)](https://zenodo.org/records/19104092); [Dominik, *A Falsification-Driven Structural Reconstruction of the Zodiac Z13 Cipher* (Zenodo 22818582)](https://zenodo.org/records/22818582).
 
 ### Observed Name Similarity and the Gaikowski Family
 
