@@ -274,7 +274,9 @@ Their treatment differs between the four-symbol-merge and 3+2 normalization hypo
 
 One possible explanation is that the central segment retained symbols that function as clues or key elements needed to interpret the original message. If so, its comparatively low apparent complexity may not be accidental: the segment may have been left relatively unchanged because these potentially informative features needed to remain recognizable.
 
-This is an interpretation of the observed candidate-generation behavior, not proof that `K` and `M` are actual decryption keys or that either candidate is the plaintext. Further testing is needed to determine whether their apparent importance persists under alternative normalization rules and encoding models.
+Subsequent follow-up research also brought the candidate `EILEENE NEWLEN` into focus. Although this candidate had already appeared in the initial pattern-matching results, its later examination provided an additional context in which the potential key role of `K` and `M` could be considered. The observations therefore suggest that these two symbols may be relevant not only to the `GENEVEVE VINGE` and `GENEVIVE VINGE` grouping results, but also to the interpretation of the `EILEENE NEWLEN` candidate. This is a recurring structural observation across the initial and follow-up research, rather than independent proof of a particular key mechanism.
+
+This remains an interpretation of the observed candidate-generation behavior, not proof that `K` and `M` are actual decryption keys or that any of the candidate strings is the plaintext. Further testing is needed to determine whether their apparent importance persists under alternative normalization rules and encoding models.
 
 #### Comparing the outer regions
 
