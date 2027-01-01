@@ -264,6 +264,16 @@ Therefore, the repeated `⊗` symbols should not automatically be interpreted as
 
 This remains a comparative hypothesis. The visible repetition alone cannot establish the actual randomness of the underlying plaintext or encoding process.
 
+#### The potential key role of K and M
+
+The candidate-generation experiments also suggest that the symbols `K` and `M`, located within this comparatively regular central segment, may have played an important role in producing the candidate readings `GENEVEVE VINGE` and `GENEVIVE VINGE`.
+
+Their treatment differs between the four-symbol-merge and 3+2 normalization hypotheses, and this difference is reflected in the candidate strings. In particular, the resulting first-name variation at zero-based position 5 indicates that the handling of the symbol `K` is relevant to the distinction between the two outputs. The symbol `M` is also part of the merge assumptions that produce these candidate patterns.
+
+One possible explanation is that the central segment retained symbols that function as clues or key elements needed to interpret the original message. If so, its comparatively low apparent complexity may not be accidental: the segment may have been left relatively unchanged because these potentially informative features needed to remain recognizable.
+
+This is an interpretation of the observed candidate-generation behavior, not proof that `K` and `M` are actual decryption keys or that either candidate is the plaintext. Further testing is needed to determine whether their apparent importance persists under alternative normalization rules and encoding models.
+
 #### Comparing the outer regions
 
 The two outer blocks contain different symbols, but their corresponding positions can be paired for further investigation:
