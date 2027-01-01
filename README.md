@@ -122,6 +122,214 @@ There are 560 such hypotheses. Using the same exact 13-position equality-pattern
 |---|---:|---:|---:|
 | 3+2 | 560 | 24 | 74 |
 
+## 5. Analysis Approach and Candidate Generation
+
+This research began with an observation about the repeated symbols in the working Z13 transcription:
+
+```text
+A E N z 0 K 0 M 0 [ N A M
+```
+
+Rather than immediately interpreting these symbols as conventional ciphertext characters, I explored whether their occurrence patterns could represent transitions in an underlying state system.
+
+### 5.1. Initial Observation: Repeated Symbols as State Boundaries
+
+The symbols `A` and `N`, which appear near the beginning of the ciphertext, also reappear toward its end.
+
+I considered whether these repetitions could represent the declaration and subsequent release of states, similar to opening and closing operations in a stateful system.
+
+This suggested that the ciphertext might contain structural information beyond the symbols themselves.
+
+### 5.2. Binary Flip: Modeling Symbol Occurrences as State Transitions
+
+To explore this idea, I introduced a simple binary state machine.
+
+Each distinct symbol was assigned an independent binary state, initially set to `0`. Whenever a symbol appeared, its corresponding state was toggled:
+
+- `0` becomes `1`.
+- `1` becomes `0`.
+- All other symbol states remain unchanged.
+
+The states are displayed in the order in which their corresponding symbols first appear: `A, E, N, z, 0, K, M, [`.
+
+**Binary flip output:**
+
+| Position | Input | A | E | N | z | 0 | K | M | [ | State vector |
+|---:|:---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 0 | A | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | `10000000` |
+| 1 | E | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | `11000000` |
+| 2 | N | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | `11100000` |
+| 3 | z | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | `11110000` |
+| 4 | 0 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | `11111000` |
+| 5 | K | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | `11111100` |
+| 6 | 0 | 1 | 1 | 1 | 1 | 0 | 1 | 0 | 0 | `11110100` |
+| 7 | M | 1 | 1 | 1 | 1 | 0 | 1 | 1 | 0 | `11110110` |
+| 8 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | `11111110` |
+| 9 | [ | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | `11111111` |
+| 10 | N | 1 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | `11011111` |
+| 11 | A | 0 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | `01011111` |
+| 12 | M | 0 | 1 | 0 | 1 | 1 | 1 | 0 | 1 | `01011101` |
+
+The resulting state sequence shows how each symbol changes its corresponding binary state as the ciphertext progresses.
+
+This representation is a bookkeeping model of symbol occurrences. It does not, by itself, demonstrate that the original cipher uses a binary state machine.
+
+### 5.3. Transition Counts: Measuring Symbol Activity
+
+I also counted the number of state transitions associated with each symbol.
+
+Since each occurrence triggers one binary flip, the transition count is equal to the total number of occurrences of that symbol.
+
+**Transition counts:**
+
+| Symbol | Occurrences | State transitions | Final state |
+|---|---:|---:|---:|
+| A | 2 | 2 | 0 |
+| E | 1 | 1 | 1 |
+| N | 2 | 2 | 0 |
+| z | 1 | 1 | 1 |
+| 0 | 3 | 3 | 1 |
+| K | 1 | 1 | 1 |
+| M | 2 | 2 | 0 |
+| [ | 1 | 1 | 1 |
+| **Total** | **13** | **13** | — |
+
+The transition counts distinguish symbols that occur repeatedly from those that appear only once.
+
+The final binary state also provides a simple parity representation:
+
+- Symbols with an even number of occurrences return to state `0`.
+- Symbols with an odd number of occurrences remain in state `1`.
+
+This provides another way to examine the structure of the ciphertext without assigning plaintext characters.
+
+### 5.4. Information Complexity and Hidden Repetition
+
+The binary-state analysis suggested that the visible repetition of ciphertext symbols might not necessarily correspond directly to repetition in the original plaintext.
+
+I therefore considered whether the encryption process might use different ciphertext symbols to represent repeated plaintext characters, potentially concealing repetition through symbol variation.
+
+This leads to a broader question: could different segments of the ciphertext have different levels of encoding complexity?
+
+Consider the following segmentation:
+
+```text
+A E N ⊕ | ⊗ K ⊗ M ⊗ | ⊥ N A M
+```
+
+The three regions can be examined under different assumptions:
+
+| Region | Observed structure | Working interpretation |
+|---|---|---|
+| `A E N ⊕` | Four distinct symbols | Potentially conceals repetition or an underlying structure through varied symbol selection |
+| `⊗ K ⊗ M ⊗` | Repeated `⊗` symbols | May have been left unchanged because its underlying structure already exhibited sufficiently low randomness |
+| `⊥ N A M` | Four distinct symbols | Potentially conceals repetition or an underlying structure through varied symbol selection |
+
+#### Two interpretations of the central region
+
+The central region, `⊗ K ⊗ M ⊗`, presents a structural distinction from the two outer regions.
+
+Two possible explanations are considered:
+
+1. **Concealed Randomness:** Its apparent simplicity may have been deliberately constructed to disguise an underlying random or more complex structure.
+2. **Preserved Simplicity:** The region may already have exhibited sufficiently low randomness, making additional symbol variation or structural obfuscation unnecessary.
+
+Although the first explanation cannot be ruled out, the current analysis gives greater weight to the second.
+
+This interpretation is partly motivated by the apparent effort to reduce or alter structural complexity in the surrounding regions. If the encoding process involved deliberate complexity adjustments, the central region may have required no further modification because its existing structure was already sufficiently regular.
+
+Therefore, the repeated `⊗` symbols should not automatically be interpreted as evidence of randomized symbol selection. They may instead represent a region whose underlying structure was already sufficiently predictable or regular, and was consequently left unchanged.
+
+This remains a comparative hypothesis. The visible repetition alone cannot establish the actual randomness of the underlying plaintext or encoding process.
+
+#### Comparing the outer regions
+
+The two outer blocks contain different symbols, but their corresponding positions can be paired for further investigation:
+
+| First block | Second block | Zero-based position |
+|---|---|---:|
+| A | ⊥ | 0 |
+| E | N | 1 |
+| N | A | 2 |
+| ⊕ | M | 3 |
+
+This positional correspondence is an experimental assumption. It does not establish that the paired symbols represent identical plaintext characters.
+
+The objective is to determine whether the two blocks share a hidden structural or state-transition relationship despite having different visible symbols.
+
+#### Comparing Possible Encoding Mechanisms
+
+The observed differences between the three segments raise the possibility that the encoding process did not apply the same level of structural complexity throughout the ciphertext.
+
+Several explanations remain possible:
+
+1. **Selective symbol variation:** Different symbols may have been used to conceal repeated plaintext characters in certain regions.
+2. **Preserved regularity:** Regions that already exhibited sufficiently low randomness may have been left unchanged.
+3. **Context-dependent encoding:** Symbol representation may have depended on the surrounding structure or an internal encoding state.
+
+These possibilities are not mutually exclusive.
+
+Further analysis should determine whether the observed symbol distribution can be explained by a combination of these mechanisms, rather than assuming a single uniform substitution rule.
+
+#### Complexity-based interpretation
+
+The analysis therefore focuses on:
+
+1. The frequency and positions of repeated symbols.
+2. The distribution of distinct symbols within each region.
+3. Possible positional relationships between the two outer blocks.
+4. Whether alternative symbol assignments reveal a shared hidden pattern.
+5. Whether forward and reverse transition analysis produces comparable structures.
+6. Whether a simpler encoding model can explain the central region without introducing unnecessary complexity.
+7. Whether different encoding mechanisms better explain the structural differences between the regions.
+
+The previously solved Z408 cipher provided inspiration for examining repeated-symbol relationships. The broader concept also has parallels with modern malware obfuscation, where representations are deliberately altered to conceal recognizable patterns.
+
+**Working interpretation:** The ciphertext may contain regions with different levels of encoding complexity. The outer regions may use varied symbol selection to conceal underlying repetition, while the central region may have been left unchanged because its existing structure already exhibited sufficiently low randomness.
+
+An alternative explanation, in which apparent regularity was deliberately introduced to conceal an otherwise random or complex structure, remains possible. However, the current analysis gives greater weight to the preserved-simplicity interpretation of the central region.
+
+This remains a hypothesis to be tested, not an established property of Z13.
+
+### 5.5. Census-Based Name Matching
+
+If the ciphertext represented a person's name, population datasets could provide useful constraints.
+
+I therefore used publicly available US Census Bureau first-name and surname datasets to search for 13-character name combinations whose equality patterns matched the normalized ciphertext.
+
+The process consisted of:
+
+1. Generating a normalized ciphertext pattern under a selected symbol-merging hypothesis.
+2. Combining a first name and surname into a single 13-character string.
+3. Converting the candidate string into a canonical equality pattern.
+4. Comparing the candidate pattern against the normalized ciphertext pattern.
+5. Retaining candidates that matched all 13 positions exactly.
+
+The four-symbol merge was used as the baseline experiment. Additional experiments explored separate 3+2 and 2+2+2 grouping configurations.
+
+These experiments allowed different assumptions about symbol equivalence to be evaluated without requiring a plaintext substitution key in advance.
+
+**Important methodological distinction:** These Census-based experiments test whether selected distinct ciphertext symbols can be treated as equivalent plaintext-letter classes. They do not implement the alternative model in which repeated plaintext characters may be represented by different ciphertext symbols. The segment-based encoding hypothesis therefore remains a separate research direction.
+
+### 5.6. Candidate Generation
+
+Applying the normalization hypotheses and Census-based pattern search produced two particularly similar candidate strings:
+
+| Experiment | Candidate | First-name length | Surname | Surname length |
+|---|---|---:|---|---:|
+| Four-symbol merge | `GENEVEVE VINGE` | 8 | VINGE | 5 |
+| 3+2 grouping | `GENEVIVE VINGE` | 8 | VINGE | 5 |
+
+Both candidates share the surname `VINGE`. Their first names differ at only one character, at zero-based position 5.
+
+The fact that two different normalization configurations produced such similar strings motivated further investigation into their spelling patterns and possible overlaps with previously published Z13 candidate research.
+
+These results are exploratory pattern matches. They do not establish that either string is the original plaintext, that either name belongs to a particular individual, or that either person has any connection to the Zodiac case.
+
+The candidate-generation results should also be distinguished from the segment-based encoding hypothesis. The latter has not yet been incorporated into the Census matching algorithm.
+
+**Z13 remains unsolved.**
+
 ### Similar Names Across the Four-Symbol and 3+2 Experiments
 
 Two separate experiments produced candidates with the same surname and very similar first names:
@@ -173,7 +381,7 @@ The Gaikowski surname also appears in FBI FOIA-related records. However, these n
 
 **This is an exploratory observation, not evidence of criminal involvement or identification.**
 
-## 5. Official records and FOIA references
+## 6. Official records and FOIA references
 
 For primary-source government material, consult:
 
@@ -183,10 +391,12 @@ For primary-source government material, consult:
 
 **Important:** A person's name appearing as the subject of a FOIA request log is not, by itself, proof that the person was a Zodiac suspect, was investigated in connection with the case, or was implicated in a crime. A FOIA log documents a records request; the underlying released records must be read and evaluated separately. This repository makes no claims about family relationships, private life, or anyone's involvement in the case.
 
-## 6. Limitations
+## 7. Limitations
 
 - Z13 is only 13 symbols long. Many strings and assumptions can share a short equality pattern.
-- The experiment assumes that selected distinct cipher symbols can be treated as one plaintext-letter class. That assumption has not been independently established.
+- The normalization experiment assumes that selected distinct cipher symbols can be treated as one plaintext-letter class. That assumption has not been independently established.
+- The segment-based encoding-complexity hypothesis is exploratory and has not been tested against a complete encoding model. Visible repetition and symbol diversity do not independently establish different encoding mechanisms.
+- The current Census matching experiments do not model homophonic, randomized, cyclic, or context-dependent symbol selection.
 - The known Z408 and Z340 solutions do not establish that Z13 uses the same cipher method.
 - This search does not test every possible cipher system, including transposition, polyalphabetic methods, null symbols, spelling variation, or non-name plaintext.
 - Census first-name and surname lists are aggregate datasets, not a verified directory of full-name combinations.
@@ -194,14 +404,14 @@ For primary-source government material, consult:
 
 **Z13 remains unsolved. No candidate should be described as the identified Zodiac Killer on the basis of this experiment.**
 
-## 7. References
+## 8. References
 
 - [Open Cryptology: On the 32-Character Zodiac Cipher](https://opencryptology.org/2023/982/text)
 - [FBI Vault: The Zodiac Killer](https://vault.fbi.gov/The%20Zodiac%20Killer)
 - [Wolfram: The Solution of the Zodiac Killer's 340-Character Cipher](https://blog.wolfram.com/2021/03/24/the-solution-of-the-zodiac-killers-340-character-cipher/)
 - [Virginia Tech: The New Cryptographers](https://news.vt.edu/articles/2021/04/the-new-cryptographers.html)
 
-## 8. Repository files
+## 9. Repository files
 
 The repository contains the four-symbol-merge experiment and the additional 3+2 results:
 
@@ -224,7 +434,7 @@ Suggested next steps:
 4. Compare observed match counts with randomized-pattern baselines.
 5. Keep exact pattern matches separate from approximate spelling similarities and documentary research.
 
-## 9. License
+## 10. License
 
 Unless otherwise noted, the original research documentation and materials in this repository are licensed under **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**.
 
