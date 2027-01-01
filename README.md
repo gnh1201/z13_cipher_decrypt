@@ -462,6 +462,17 @@ A more rigorous follow-up should use matched simulation conditions, empirical nu
 
 **Working conclusion:** The current results identify EILEENE NEWLEN as a noteworthy numerical match to Z340 in H3 entropy. Z340 appears to be a more promising reference for further exploration than Z408 in this particular experiment. However, neither observation establishes a Z13 solution or provides statistically significant evidence in favor of a specific candidate.
 
+
+### 8.6. Follow-up Research: Historical Directory Records for Similar Names
+
+As part of a subsequent investigation following the initial candidate analysis, historical city directories from the San Francisco area were reviewed for names resembling the candidate string `EILEENE NEWLEN`. Similar names were found in directories spanning the 1930s and 1940s, including `Eileen Newlen` (1935, 1937, and 1948–1949), as well as `Darrel Newlen` and `Ella`, who appeared alongside Eileen in earlier entries.
+
+San Francisco is also among the geographical areas associated with the Zodiac case. However, the presence of similar names in local directories does not establish any connection between the listed individuals and the Zodiac case or its investigation.
+
+A review of publicly searchable FBI case materials did not identify `Darrel Newlen` or `Ella Newlen` as named individuals. This finding is limited to the materials reviewed and does not establish their absence from all case records.
+
+The directory entries are based on searchable historical transcriptions; the original scanned pages should be consulted to verify the entries.
+
 ## 9. References
 
 - [Open Cryptology: On the 32-Character Zodiac Cipher](https://opencryptology.org/2023/982/text)
