@@ -508,7 +508,17 @@ Suggested next steps:
 4. Compare observed match counts with randomized-pattern baselines.
 5. Keep exact pattern matches separate from approximate spelling similarities and documentary research.
 
-## 11. License
+## 11. Conclusion
+
+This research builds upon the exploratory structural analysis presented in version 1.0. The original candidate results and analysis methodology remain unchanged, while additional follow-up research has been added to investigate the statistical properties of the generated candidates and examine whether similar names can be found in independent historical and documentary sources.
+
+The four-symbol-merge experiment produced `GENEVEVE VINGE`, while the 3+2 grouping experiment produced `GENEVIVE VINGE`. Both candidates share the same 8+5 character structure and seven of eight first-name characters in the same positions. This similarity is an interesting observation, but the experiments use the same short ciphertext and underlying Census datasets, so it should not be treated as independent statistical confirmation.
+
+Subsequent entropy-based research identified `EILEENE NEWLEN` as a numerically close H3 match to the historical Z340 ciphertext. A similar name, `Eileen Newlen`, was also observed in historical San Francisco-area city directories. These are statistical and documentary observations only. The entropy comparisons rely on a simplified simulation model and do not establish that any candidate is the plaintext of Z13 or that any listed individual had a connection to the Zodiac case.
+
+The purpose of this research is to preserve the original structural analysis, document additional statistical and documentary investigations, and make the methodology and its limitations available for independent examination. Z13 remains unsolved, and none of the candidates presented here should be treated as a confirmed solution or identification.
+
+## 12. License
 
 Unless otherwise noted, the original research documentation and materials in this repository are licensed under **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**.
 
