@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import csv,itertools,math,re
+import argparse,csv,itertools,math,re
 from collections import Counter,defaultdict
 from pathlib import Path
 CIPHER=['A','E','N','⊕','⊗','K','⊗','M','⊗','⊥','N','A','M']
@@ -53,8 +53,13 @@ def walk(node,target,pos,mapping,used,found):
    if ch==END or ch in used:continue
    mapping[cls]=ch;used.add(ch);walk(child,target,pos+1,mapping,used,found);used.remove(ch);del mapping[cls]
 def main():
- firsts=read_counts('/mnt/data/Names2020_FirstNames_Sex(Sheet1).csv','FIRST NAME')
- lasts=read_counts('/mnt/data/Names2020_LastNames_RaceHispanic(Sheet1).csv','LAST NAME')
+ ap=argparse.ArgumentParser(description='Search Z13 four-symbol-merge hypotheses against Census name CSVs.')
+ ap.add_argument('--first-names',default='Names2020_FirstNames_Sex(Sheet1).csv')
+ ap.add_argument('--last-names',default='Names2020_LastNames_RaceHispanic(Sheet1).csv')
+ ap.add_argument('--output-prefix',default='01_z13_census_quad')
+ args=ap.parse_args()
+ firsts=read_counts(args.first_names,'FIRST NAME')
+ lasts=read_counts(args.last_names,'LAST NAME')
  bylen=defaultdict(dict)
  for n,c in lasts.items():
   if 1<=len(n)<=12:bylen[len(n)][n]=c
@@ -79,11 +84,11 @@ def main():
   for rank,(proxy,first,last,fc,lc) in enumerate(scored,1):
    rows.append({'hypothesis':label,'pattern':target,'rank_within_hypothesis':rank,'first_name':first,'surname':last,'first_count':fc,'surname_count':lc,'marginal_count_product_proxy':proxy})
   print(f'{label:15} matches={len(scored):4} top=' + (f'{scored[0][1]} {scored[0][2]} ({scored[0][0]:,})' if scored else 'NONE'))
- with open('/mnt/data/z13_census_quad_hypothesis_summary.csv','w',newline='',encoding='utf-8-sig') as f:
+ with open(f'{args.output_prefix}_hypothesis_summary.csv','w',newline='',encoding='utf-8-sig') as f:
   w=csv.DictWriter(f,fieldnames=list(summary[0]));w.writeheader();w.writerows(summary)
- with open('/mnt/data/z13_census_quad_name_matches.csv','w',newline='',encoding='utf-8-sig') as f:
+ with open(f'{args.output_prefix}_name_matches.csv','w',newline='',encoding='utf-8-sig') as f:
   w=csv.DictWriter(f,fieldnames=list(rows[0]) if rows else ['hypothesis']);w.writeheader();w.writerows(rows)
  unique={(r['first_name'],r['surname']) for r in rows}
  print(f'\nFirst names: {len(firsts):,}; surnames: {len(lasts):,}; hypotheses: {len(summary)}; total hits: {len(rows):,}; unique pairs: {len(unique):,}')
- print('Files: z13_census_quad_hypothesis_summary.csv, z13_census_quad_name_matches.csv')
+ print(f'Files: {args.output_prefix}_hypothesis_summary.csv, {args.output_prefix}_name_matches.csv')
 if __name__=='__main__':main()
