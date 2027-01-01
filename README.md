@@ -338,13 +338,15 @@ To identify possible overlaps with previously published Z13 candidates, we compa
 | HANASH | `SHANAYA HANASH`, `SHAWANA HANASH` | 2+2+2 | Similar spelling to HABASH proposals above |
 | HADASH | `SHARADA HADASH`, `SHADAYA HADASH` | 2+2+2 | Similar spelling to HABASH proposals above |
 | MANANGAN | `ANGLA MANANGAN`, `ANGIA MANANGAN` | 3+2 | `NANNANLA` (Matthew Dominik) |
+| MAHANNAH | `AANYA MAHANNAH`, `ANNIA MAHANNAH`, `ANNYA MAHANNAH`, `AUNNA MAHANNAH` | 3+2 | `NANNANLA` (Matthew Dominik) |
+| MAHANNAH | `AHNYA MAHANNAH` | 2+2+2 | Same proposal above |
 | MANANTAN | `ANTIA MANANTAN`, `ANTHA MANANTAN` | 3+2 | `NANNANLA` (Matthew Dominik) |
 | MANANTAN | `ATTIA MANANTAN` | 2+2+2 | Same proposal above |
 | VANARMAN | `AAMNA VANARMAN` | 3+2 | `AIMNOTONORMAN` (Matthew Dominik) |
 
 The exact surname overlaps are **HABASH** and **HARRAH**. `REZENDEZ` is a spelling-similar result to the previously discussed `RESENDES` candidate, not an exact surname overlap. **HANASH** and **HADASH** are spelling variants resembling **HABASH**, rather than exact surname matches. For HARRAH, our search returned three first-name variants across two configurations: `AIRIANA` in 2+2+2, and `AARIANA` and `ARRIANA` in 3+2. The previously published candidate is `ADRIAN A HARRAH`; none of our complete names is an exact match.
 
-The MANANGAN and MANANTAN rows are approximate surname-level similarities to the previously proposed string `NANNANLA`; the VANARMAN row is an approximate surname-level similarity to `AIMNOTONORMAN`. These are lexical comparisons, not exact candidate matches or evidence that the studies use the same method. The Zenodo record for `NANNANLA` (19104092) identifies itself as replaced by later records, including 22818582; the later 22818582 paper explicitly downgrades the earlier NANNANLA closure-signature claim and withdraws its downstream Z32 angle construction. The `AIMNOTONORMAN` paper presents a different constraint-based candidate and describes its remaining letters as lexical completions, not values uniquely forced by Z13. These qualifications should be considered when comparing the proposals.
+The MANANGAN, MANANTAN, and MAHANNAH rows are approximate surname-level similarities to the previously proposed string `NANNANLA`; the VANARMAN row is an approximate surname-level similarity to `AIMNOTONORMAN`. These are lexical comparisons, not exact candidate matches or evidence that the studies use the same method. The Zenodo record for `NANNANLA` (19104092) identifies itself as replaced by later records, including 22818582; the later 22818582 paper explicitly downgrades the earlier NANNANLA closure-signature claim and withdraws its downstream Z32 angle construction. The `AIMNOTONORMAN` paper presents a different constraint-based candidate and describes its remaining letters as lexical completions, not values uniquely forced by Z13. These qualifications should be considered when comparing the proposals.
 
 These are candidate-string and surname-level overlaps only. The Census first-name and surname tables do not establish that a particular full-name combination belonged to a real person. Nor do these similarities establish any connection to the Zodiac case. Since all configurations analyze the same short cipher, results across them should not be treated as independent evidence.
 
