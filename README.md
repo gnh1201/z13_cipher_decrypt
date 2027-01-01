@@ -465,13 +465,13 @@ A more rigorous follow-up should use matched simulation conditions, empirical nu
 
 ### 8.6. Follow-up Research: Historical Directory Records for Similar Names
 
-As part of a subsequent investigation following the initial candidate analysis, historical city directories from the San Francisco area were reviewed for names resembling the candidate string `EILEENE NEWLEN`. Similar names were found in directories spanning the 1930s and 1940s, including `Eileen Newlen` (1935, 1937, and 1948–1949), as well as `Darrel Newlen` and `Ella`, who appeared alongside Eileen in earlier entries.
+As part of a subsequent investigation following the initial candidate analysis, historical city directories from the San Francisco area were reviewed for names resembling the candidate string `EILEENE NEWLEN`. A similar name, `Eileen Newlen`, appears in directories from 1935, 1937, and 1948–1949.
 
-San Francisco is also among the geographical areas associated with the Zodiac case. However, the presence of similar names in local directories does not establish any connection between the listed individuals and the Zodiac case or its investigation.
+The review also noted other names appearing in the same historical directory entries as part of the broader documentary cross-check. These names are mentioned only as details found in the directories; the available records do not establish any relationship among the individuals or any connection to the Zodiac case.
 
-A review of publicly searchable FBI case materials did not identify `Darrel Newlen` or `Ella Newlen` as named individuals. This finding is limited to the materials reviewed and does not establish their absence from all case records.
+San Francisco is among the geographical areas associated with the Zodiac case, but this geographical overlap does not establish a connection between the directory entries and the case.
 
-The directory entries are based on searchable historical transcriptions; the original scanned pages should be consulted to verify the entries.
+The directory entries are based on searchable historical transcriptions; the original scanned pages should be consulted to verify them.
 
 ## 9. References
 
