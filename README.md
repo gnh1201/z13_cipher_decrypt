@@ -338,7 +338,7 @@ To identify possible overlaps with previously published Z13 candidates, we compa
 | HANASH | `SHANAYA HANASH`, `SHAWANA HANASH` | 2+2+2 | Similar spelling to HABASH proposals above |
 | HADASH | `SHARADA HADASH`, `SHADAYA HADASH` | 2+2+2 | Similar spelling to HABASH proposals above |
 | MANANGAN | `ANGLA MANANGAN`, `ANGIA MANANGAN` | 3+2 | `NANNANLA` (Matthew Dominik) |
-| MANANTAN | `ANTIA MANANTAN`, `ANTHA MANANTAN` | 3+2 | `NANNANLA` (Matthew Dominik; [Zenodo record 19104092](https://zenodo.org/records/19104092)) |
+| MANANTAN | `ANTIA MANANTAN`, `ANTHA MANANTAN` | 3+2 | `NANNANLA` (Matthew Dominik) |
 | MANANTAN | `ATTIA MANANTAN` | 2+2+2 | Same proposal above |
 | VANARMAN | `AAMNA VANARMAN` | 3+2 | `AIMNOTONORMAN` (Matthew Dominik) |
 
