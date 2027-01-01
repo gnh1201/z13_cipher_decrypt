@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+"""Validate Z13 2+2+2 symbol-merge hypotheses against Census name CSVs.
+
+Select six of the eight cipher-symbol classes and partition them into three
+disjoint pairs. Each pair is merged into a separate equivalence class. The
+remaining two classes stay distinct. There are C(8,6)*15 = 420 hypotheses.
+
+Usage:
+  python 03_z13_222_validation.py
+  python 03_z13_222_validation.py --first-names first.csv --last-names last.csv
+"""
+import argparse, csv, itertools
+from collections import Counter, defaultdict
+from pathlib import Path
+
+CIPHER = ['A','E','N','⊕','⊗','K','⊗','M','⊗','⊥','N','A','M']
+SYMBOLS = list(dict.fromkeys(CIPHER))
+END = '\\0'
+
+def clean(value):
+    return ''.join(c for c in str(value).upper() if 'A' <= c <= 'Z')
+
+def canonical(seq):
+    labels, out = {}, []
+    for symbol in seq:
+        if symbol not in labels:
+            labels[symbol] = chr(65 + len(labels))
+        out.append(labels[symbol])
+    return ''.join(out)
+
+def read_counts(path, column):
+    with open(path, encoding='utf-8-sig', newline='') as f:
+        rows = list(csv.reader(f))
+    i = next(i for i, row in enumerate(rows)
+             if column in [x.strip().upper() for x in row])
+    header = [x.strip().upper() for x in rows[i]]
+    ni, ci = header.index(column), header.index('FREQUENCY (COUNT)')
+    counts = Counter()
+    for row in rows[i+1:]:
+        if len(row) <= max(ni, ci): continue
+        name, raw = clean(row[ni]), row[ci].replace(',', '').strip()
+        if not name or not raw: continue
+        try: count = int(float(raw))
+        except ValueError: continue
+        if count > 0: counts[name] += count
+    return counts
+
+def trie_for(names):
+    root = {}
+    for name, count in names.items():
+        node = root
+        for c in name: node = node.setdefault(c, {})
+        node[END] = (name, count)
+    return root
+
+def prefix_mapping(prefix, target):
+    mapping, used = {}, {}
+    for cls, char in zip(target, prefix):
+        if cls in mapping:
+            if mapping[cls] != char: return None
+        else:
+            if char in used and used[char] != cls: return None
+            mapping[cls], used[char] = char, cls
+    return mapping
+
+def walk(node, target, pos, mapping, used, found):
+    if pos == len(target):
+        if END in node: found.append(node[END])
+        return
+    cls = target[pos]
+    if cls in mapping:
+        child = node.get(mapping[cls])
+        if child is not None: walk(child, target, pos+1, mapping, used, found)
+        return
+    for char, child in node.items():
+        if char == END or char in used: continue
+        mapping[cls] = char; used.add(char)
+        walk(child, target, pos+1, mapping, used, found)
+        used.remove(char); del mapping[cls]
+
+def pair_partitions(items):
+    if not items:
+        yield ()
+        return
+    first = items[0]
+    for i in range(1, len(items)):
+        second = items[i]
+        rest = items[1:i] + items[i+1:]
+        for tail in pair_partitions(rest):
+            yield ((first, second),) + tail
+
+def build_hypotheses():
+    for selected in itertools.combinations(SYMBOLS, 6):
+        for pairs in pair_partitions(selected):
+            replacements = {s: pair[0] for pair in pairs for s in pair}
+            transformed = [replacements.get(s, s) for s in CIPHER]
+            label = ' ; '.join('='.join(pair) for pair in pairs)
+            yield label, canonical(transformed)
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('--first-names', default='Names2020_FirstNames_Sex(Sheet1).csv')
+    ap.add_argument('--last-names', default='Names2020_LastNames_RaceHispanic(Sheet1).csv')
+    ap.add_argument('--output-prefix', default='03_z13_222')
+    args = ap.parse_args()
+    firsts = read_counts(args.first_names, 'FIRST NAME')
+    lasts = read_counts(args.last_names, 'LAST NAME')
+    by_length = defaultdict(dict)
+    for name, count in lasts.items():
+        if 1 <= len(name) <= 12: by_length[len(name)][name] = count
+    tries = {n: trie_for(group) for n, group in by_length.items()}
+    matches, summary = [], []
+    hypotheses = list(build_hypotheses())
+    for label, pattern in hypotheses:
+        hits = {}
+        for flen in range(1, 13):
+            trie = tries.get(13-flen)
+            if trie is None: continue
+            for first, fc in firsts.items():
+                if len(first) != flen: continue
+                mapping = prefix_mapping(first, pattern[:flen])
+                if mapping is None: continue
+                found = []
+                walk(trie, pattern, flen, mapping.copy(), set(mapping.values()), found)
+                for last, lc in found: hits[(first,last)] = (fc,lc)
+        scored = sorted((fc*lc, first, last, fc, lc)
+                        for (first,last),(fc,lc) in hits.items())
+        scored.reverse()
+        summary.append({'hypothesis':label,'pattern':pattern,'match_count':len(scored)})
+        for rank,(proxy,first,last,fc,lc) in enumerate(scored,1):
+            matches.append({'hypothesis':label,'pattern':pattern,
+                'rank_within_hypothesis':rank,'first_name':first,'surname':last,
+                'first_count':fc,'surname_count':lc,
+                'marginal_count_product_proxy':proxy})
+    prefix = args.output_prefix
+    with open(f'{prefix}_hypothesis_summary.csv','w',newline='',encoding='utf-8-sig') as f:
+        w=csv.DictWriter(f,fieldnames=['hypothesis','pattern','match_count'])
+        w.writeheader(); w.writerows(summary)
+    fields=['hypothesis','pattern','rank_within_hypothesis','first_name','surname',
+            'first_count','surname_count','marginal_count_product_proxy']
+    with open(f'{prefix}_name_matches.csv','w',newline='',encoding='utf-8-sig') as f:
+        w=csv.DictWriter(f,fieldnames=fields); w.writeheader(); w.writerows(matches)
+    print(f'Hypotheses: {len(hypotheses)} (expected 420)')
+    print(f'Matched hypotheses: {sum(x["match_count"] > 0 for x in summary)}')
+    print(f'Matching rows: {len(matches)}')
+    print(f'Unique name pairs: {len({(x["first_name"],x["surname"]) for x in matches})}')
+    print(f'Wrote {prefix}_hypothesis_summary.csv and {prefix}_name_matches.csv')
+
+if __name__ == '__main__': main()
