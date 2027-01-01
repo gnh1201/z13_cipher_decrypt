@@ -338,7 +338,7 @@ To identify possible overlaps with previously published Z13 candidates, we compa
 | HANASH | `SHANAYA HANASH`, `SHAWANA HANASH` | 2+2+2 | Similar spelling to HABASH proposals above |
 | HADASH | `SHARADA HADASH`, `SHADAYA HADASH` | 2+2+2 | Similar spelling to HABASH proposals above |
 | MANANGAN | `ANGLA MANANGAN`, `ANGIA MANANGAN` | 3+2 | `NANNANLA` (Matthew Dominik) |
-| MAHANNAH | `AANYA MAHANNAH`, `ANNIA MAHANNAH`, `ANNYA MAHANNAH`, `AUNNA MAHANNAH` | 3+2 | `NANNANLA` (Matthew Dominik) |
+| MAHANNAH | `AANYA MAHANNAH`, `ANNIA MAHANNAH`, `ANNYA MAHANNAH`, `AUNNA MAHANNAH` | 3+2 | Same proposal above |
 | MAHANNAH | `AHNYA MAHANNAH` | 2+2+2 | Same proposal above |
 | MANANTAN | `ANTIA MANANTAN`, `ANTHA MANANTAN` | 3+2 | `NANNANLA` (Matthew Dominik) |
 | MANANTAN | `ATTIA MANANTAN` | 2+2+2 | Same proposal above |
