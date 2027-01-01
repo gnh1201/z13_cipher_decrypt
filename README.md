@@ -402,6 +402,7 @@ The repository contains the four-symbol-merge, 3+2, and 2+2+2 experiments:
 - `02_z13_32_hypothesis_summary_matched.csv` — the 24 hypotheses with at least one match in the 3+2 experiment
 - `03_z13_222_validation.py` — 2+2+2 hypothesis generation and exact-pattern validation script
 - `03_z13_222_name_matches.csv` — matching rows from the 2+2+2 experiment
+- `03_z13_222_hypothesis_summary.csv` — all 420 normalization hypotheses, including hypotheses with no matching names
 
 The 3+2 matching file records the hypothesis, canonical pattern, rank within the hypothesis, first name, surname, separate Census frequency counts, and the marginal-count product proxy. The summary file records each matching hypothesis, its canonical pattern, and its number of matching rows. The 2+2+2 script enumerates 420 hypotheses by selecting six of the eight cipher-symbol classes and partitioning them into three disjoint pairs. Its matching CSV records the hypothesis, canonical pattern, candidate names, separate Census frequency counts, and the marginal-count product proxy.
 
