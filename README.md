@@ -194,6 +194,15 @@ The states are displayed in the order in which their corresponding symbols first
 | 11 | A | 0 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | `01011111` |
 | 12 | M | 0 | 1 | 0 | 1 | 1 | 1 | 0 | 1 | `01011101` |
 
+For practical analysis, the binary-flip output can also be represented as a sequence aligned directly with the original input symbols:
+
+```text
+Input:  A E N z 0 K 0 M 0 [ N A M
+Output: 1 1 1 1 1 1 0 1 1 1 0 0 0
+```
+
+Each output value represents the state of the corresponding symbol immediately after its occurrence-triggered transition. This compact representation makes it easier to compare the binary output pattern directly with the original ciphertext sequence.
+
 The resulting state sequence shows how each symbol changes its corresponding binary state as the ciphertext progresses.
 
 The binary flip is used here solely as the simplest possible state-machine model for observing how symbol states change as each symbol occurs. It is applied independently of any assumption about the cipher's encryption method. The binary values are just a convenient way to represent toggling states; they do not imply that the original cipher uses binary encoding, binary arithmetic, or a binary state machine.
