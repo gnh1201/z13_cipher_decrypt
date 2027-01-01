@@ -333,7 +333,7 @@ To identify possible overlaps with previously published Z13 candidates, we compa
 | HABASH | `SHABANA HABASH` | 2+2+2 | Same proposals above |
 | HARRAH | `AIRIANA HARRAH` | 2+2+2 | `ADRIAN A HARRAH` (glurk) |
 | HARRAH | `AARIANA HARRAH`, `ARRIANA HARRAH` | 3+2 | Same proposal above |
-| REZENDEZ | `ENDRE REZENDEZ` | 2+2+2 | `EDDIE RESENDES` (discussed by David Oranchak; similar spelling, not an exact surname match) |
+| REZENDEZ | `ENDRE REZENDEZ` | 2+2+2 | `EDDIE RESENDES` (David Oranchak) |
 | HANASH | `SHAHARA HANASH` | 3+2 | Similar spelling to HABASH proposals above |
 | HANASH | `SHANAYA HANASH`, `SHAWANA HANASH` | 2+2+2 | Similar spelling to HABASH proposals above |
 | HADASH | `SHARADA HADASH`, `SHADAYA HADASH` | 2+2+2 | Similar spelling to HABASH proposals above |
