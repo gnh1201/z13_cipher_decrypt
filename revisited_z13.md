@@ -200,7 +200,7 @@ This is a useful correspondence between the structural hypothesis and an earlier
 
 ## 7. Candidate matches involving z, K, and M
 
-The previously generated 4-symbol, 2+2+2, and 3+2 merge datasets were filtered for candidate patterns in which the cipher symbol represented here as `z` (the `⊕` symbol in the stored hypotheses), `K`, and `M` all participate in the substitution rules. The results include both a single shared equivalence group and separate groups.
+The previously generated 4-symbol, 2+2+2, 3+2, and two-pair 2+2 merge datasets were filtered for candidate patterns in which the cipher symbol represented here as `z` (the `⊕` symbol in the stored hypotheses), `K`, and `M` all participate in the substitution rules. The results include both a single shared equivalence group and separate groups.
 
 ### 7.1 4-symbol merge
 
