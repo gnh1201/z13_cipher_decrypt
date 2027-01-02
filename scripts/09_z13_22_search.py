@@ -247,6 +247,12 @@ def main():
                 "marginal_count_product_proxy": first_count * surname_count,
             })
 
+    match_rows.sort(
+        key=lambda row: (row["hypothesis"], row["rank_within_hypothesis"])
+    )
+    for row_index, row in enumerate(match_rows):
+        row["index"] = row_index
+
     prefix = Path(args.output_prefix)
     matches_path = Path(f"{prefix}_name_matches.csv")
     summary_path = Path(f"{prefix}_hypothesis_summary.csv")
