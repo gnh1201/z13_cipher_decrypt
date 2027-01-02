@@ -360,7 +360,7 @@ To identify possible overlaps with previously published Z13 candidates, we compa
 | HARRAH | `AIRIANA HARRAH` | 2+2+2 | `ADRIAN A HARRAH` (glurk) |
 | HARRAH | `AARIANA HARRAH`, `ARRIANA HARRAH` | 3+2 | Same proposal above |
 | REZENDEZ | `ENDRE REZENDEZ` | 2+2+2 | `EDDIE RESENDES` (David Oranchak) |
-| RESENDES | `EDDIE RESENDES` | 2+2 | `EDDIE RESENDES` (David Oranchak) |
+| **RESENDES** | **`EDDIE RESENDES`** | **2+2 — exact full-name match** | **`EDDIE RESENDES` (David Oranchak)** |
 | HANASH | `SHAHARA HANASH` | 3+2 | Similar spelling to HABASH proposals above |
 | HANASH | `SHANAYA HANASH`, `SHAWANA HANASH` | 2+2+2 | Similar spelling to HABASH proposals above |
 | HADASH | `SHARADA HADASH`, `SHADAYA HADASH` | 2+2+2 | Similar spelling to HABASH proposals above |
@@ -371,7 +371,7 @@ To identify possible overlaps with previously published Z13 candidates, we compa
 | MANANTAN | `ATTIA MANANTAN` | 2+2+2 | Same proposal above |
 | VANARMAN | `AAMNA VANARMAN` | 3+2 | `AIMNOTONORMAN` (Matthew Dominik) |
 
-The 2+2 experiment produced an **exact full-name match** for `EDDIE RESENDES`, which is also listed in David Oranchak's earlier Z13 candidate discussion. In `data/09_z13_22_name_matches.csv`, it appears under the hypothesis `A=T ; E=N` (rank 1 within that hypothesis), with a marginal-count product proxy of 178,978,400. This is a direct match between a name in the external discussion and a row in the new Census-based pattern-search output; it is not proof that the name is the cipher plaintext or that the external and current methods independently establish a solution.
+**Exact full-name match — `EDDIE RESENDES`:** The 2+2 experiment reproduced the complete first-name and surname string `EDDIE RESENDES`, character for character, matching the candidate listed in David Oranchak's earlier Z13 candidate discussion. This is stronger than a shared-surname or spelling-similarity overlap: both name components match exactly. In `data/09_z13_22_name_matches.csv`, it appears under the hypothesis `A=T ; E=N` (rank 1 within that hypothesis), with a marginal-count product proxy of 178,978,400. This is a direct match between a name in the external discussion and a row in the new Census-based pattern-search output; it is not proof that the name is the cipher plaintext or that the external and current methods independently establish a solution.
 
 The exact surname overlaps are **HABASH**, **HARRAH**, and **RESENDES**. `REZENDEZ` is a spelling-similar result to `RESENDES`, not an exact surname match. The 2+2 result `EDDIE RESENDES` is the exact full-name overlap; the `ENDRE REZENDEZ` row from 2+2+2 is only a spelling-similar surname case. **HANASH** and **HADASH** are spelling variants resembling **HABASH**, rather than exact surname matches. For HARRAH, our search returned three first-name variants across two configurations: `AIRIANA` in 2+2+2, and `AARIANA` and `ARRIANA` in 3+2. The previously published candidate is `ADRIAN A HARRAH`; none of our complete names is an exact match.
 
