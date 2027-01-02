@@ -351,7 +351,7 @@ This remains a hypothesis to be tested, not an established property of Z13.
 
 ### Overlap with Previously Published Z13 Candidate Research
 
-To identify possible overlaps with previously published Z13 candidates, we compared results from three pattern-search configurations: the four-symbol merge, the 3+2 grouping, and the 2+2+2 grouping. The last configuration adds three separate pairwise merges, expanding the set of normalization hypotheses examined. These are alternative pattern-search assumptions, not independent confirmations.
+To identify possible overlaps with previously published Z13 candidates, we compared results from four pattern-search configurations: the four-symbol merge, the 3+2 grouping, the 2+2+2 grouping, and the two-pair 2+2 merge. The 2+2 experiment tests two disjoint pairs of cipher-symbol classes as separate merged groups. These are alternative pattern-search assumptions, not independent confirmations.
 
 | Surname | Our candidate(s) | Method | Previously published candidate(s) |
 |---|---|---|---|
@@ -360,6 +360,7 @@ To identify possible overlaps with previously published Z13 candidates, we compa
 | HARRAH | `AIRIANA HARRAH` | 2+2+2 | `ADRIAN A HARRAH` (glurk) |
 | HARRAH | `AARIANA HARRAH`, `ARRIANA HARRAH` | 3+2 | Same proposal above |
 | REZENDEZ | `ENDRE REZENDEZ` | 2+2+2 | `EDDIE RESENDES` (David Oranchak) |
+| RESENDES | `EDDIE RESENDES` | 2+2 | `EDDIE RESENDES` (David Oranchak) |
 | HANASH | `SHAHARA HANASH` | 3+2 | Similar spelling to HABASH proposals above |
 | HANASH | `SHANAYA HANASH`, `SHAWANA HANASH` | 2+2+2 | Similar spelling to HABASH proposals above |
 | HADASH | `SHARADA HADASH`, `SHADAYA HADASH` | 2+2+2 | Similar spelling to HABASH proposals above |
@@ -370,7 +371,9 @@ To identify possible overlaps with previously published Z13 candidates, we compa
 | MANANTAN | `ATTIA MANANTAN` | 2+2+2 | Same proposal above |
 | VANARMAN | `AAMNA VANARMAN` | 3+2 | `AIMNOTONORMAN` (Matthew Dominik) |
 
-The exact surname overlaps are **HABASH** and **HARRAH**. `REZENDEZ` is a spelling-similar result to the previously discussed `RESENDES` candidate, not an exact surname overlap. **HANASH** and **HADASH** are spelling variants resembling **HABASH**, rather than exact surname matches. For HARRAH, our search returned three first-name variants across two configurations: `AIRIANA` in 2+2+2, and `AARIANA` and `ARRIANA` in 3+2. The previously published candidate is `ADRIAN A HARRAH`; none of our complete names is an exact match.
+The 2+2 experiment produced an **exact full-name match** for `EDDIE RESENDES`, which is also listed in David Oranchak's earlier Z13 candidate discussion. In `data/09_z13_22_name_matches.csv`, it appears under the hypothesis `A=T ; E=N` (rank 1 within that hypothesis), with a marginal-count product proxy of 178,978,400. This is a direct match between a name in the external discussion and a row in the new Census-based pattern-search output; it is not proof that the name is the cipher plaintext or that the external and current methods independently establish a solution.
+
+The exact surname overlaps are **HABASH**, **HARRAH**, and **RESENDES**. `REZENDEZ` is a spelling-similar result to `RESENDES`, not an exact surname match. The 2+2 result `EDDIE RESENDES` is the exact full-name overlap; the `ENDRE REZENDEZ` row from 2+2+2 is only a spelling-similar surname case. **HANASH** and **HADASH** are spelling variants resembling **HABASH**, rather than exact surname matches. For HARRAH, our search returned three first-name variants across two configurations: `AIRIANA` in 2+2+2, and `AARIANA` and `ARRIANA` in 3+2. The previously published candidate is `ADRIAN A HARRAH`; none of our complete names is an exact match.
 
 The MANANGAN, MANANTAN, and MAHANNAH rows are approximate surname-level similarities to the previously proposed string `NANNANLA`; the VANARMAN row is an approximate surname-level similarity to `AIMNOTONORMAN`. These are lexical comparisons, not exact candidate matches or evidence that the studies use the same method. The Zenodo record for `NANNANLA` (19104092) identifies itself as replaced by later records, including 22818582; the later 22818582 paper explicitly downgrades the earlier NANNANLA closure-signature claim and withdraws its downstream Z32 angle construction. The `AIMNOTONORMAN` paper presents a different constraint-based candidate and describes its remaining letters as lexical completions, not values uniquely forced by Z13. These qualifications should be considered when comparing the proposals.
 
