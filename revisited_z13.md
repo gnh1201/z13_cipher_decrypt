@@ -200,7 +200,7 @@ This is a useful correspondence between the structural hypothesis and an earlier
 
 ## 7. Candidate matches involving z, K, and M
 
-The previously generated 4-symbol, 2+2, and 3+2 merge datasets were filtered for candidate patterns in which the cipher symbol represented here as `z` (the `⊕` symbol in the stored hypotheses), `K`, and `M` all participate in the substitution rules. The results include both a single shared equivalence group and separate groups.
+The previously generated 4-symbol, 2+2+2, and 3+2 merge datasets were filtered for candidate patterns in which the cipher symbol represented here as `z` (the `⊕` symbol in the stored hypotheses), `K`, and `M` all participate in the substitution rules. The results include both a single shared equivalence group and separate groups.
 
 ### 7.1 4-symbol merge
 
@@ -210,19 +210,17 @@ The previously generated 4-symbol, 2+2, and 3+2 merge datasets were filtered for
 
 This is the direct four-symbol equality result: all four symbols map to the same character.
 
-### 7.2 2+2 merge
+### 7.2 2+2+2 merge
 
 | Hypothesis | First name | Surname | Frequency-product proxy |
 |---|---|---|---:|
-| `N = z / K = M` | OUSSAMA | MALSOM | 159,528 |
-| `z = ⊗ / K = M` | ARLEENE | NEILAN | 262,186 |
-| `z = ⊗ / K = M` | ARLEENE | NEWLAN | 143,152 |
-| `z = ⊗ / K = M` | ARLEENE | NEYLAN | 81,301 |
-| `z = ⊗ / K = M` | AILEENE | NEWLAN | 84,272 |
-| `z = ⊗ / K = M` | AILEENE | NEYLAN | 47,861 |
-| `z = ⊗ / K = M` | REANNON | ONGARO | 63,909 |
-| `z = ⊗ / K = M` | RIANNON | ONGARO | 61,479 |
-| `z = ⊥ / K = M` | ARLIENE | NEILAN | 66,052 |
+| `E = ⊥ / K = M / z = ⊗` | LAREESE | SEARLS | 171,100 |
+| `E = K / M = N / z = ⊗` | GIANNINA | NYAGA | 155,817 |
+| `E = ⊥ / K = M / z = ⊗` | AILEENE | NEILAN | 154,346 |
+| `A = z / E = N / K = M` | ELLEANA | NAHLEN | 38,784 |
+| `E = ⊗ / K = ⊥ / M = z` | TAIYANA | YANITY | 18,816 |
+
+These are the five rows in the existing 2+2+2 result file whose three disjoint pair constraints involve all of `z` (stored as `⊕`), `K`, and `M`. The table does not include other 2+2+2 matches that do not involve all three symbols.
 
 ### 7.3 3+2 merge
 
@@ -239,7 +237,7 @@ This is the direct four-symbol equality result: all four symbols map to the same
 - `GENEVEVE VINGE` appears under the strict four-symbol equality `E = z = K = M`.
 - `GENEVIVE VINGE` appears under a different 3+2 relation, `E = z = M / K = ⊥`. The shared surname is notable, although the two hypotheses are not equivalent.
 - `EILEENE NEWLEN` appears under `A = z = ⊗ / K = M`, connecting this candidate to a separate substitution structure.
-- The 2+2 results repeatedly produce the `z = ⊗ / K = M` grouping, with several name variants.
+- The 2+2+2 results contain five matching records in which `z`, `K`, and `M` all participate in the three pair constraints. These results use different equivalence relationships and do not reproduce the exact candidates from the four-symbol or 3+2 experiments.
 
 The frequency-product proxy is the product of the separate first-name and surname occurrence counts. It is a ranking aid, not a measured joint probability or evidence that a complete name occurred in the underlying population.
 
@@ -268,7 +266,7 @@ This revisit identifies several related structural observations:
 - P1, P2, and P3 form a closed triangular cycle, P1 ↔ P2 ↔ P3 ↔ P1, because each pair shares the repeated symbol `0` with the other two.
 - The first three pairs associate distinct symbols `z`, `K`, and `M` with the repeated symbol `0`.
 - The resulting working constraint `P(3) = P(5) = P(7)` is satisfied by `GENEVEVE VINGE` among the three previously compared candidates.
-- The broader merge-dataset filter produces 15 candidate records across the 4-symbol, 2+2, and 3+2 analyses.
+- The broader merge-dataset filter produces 11 candidate records across the 4-symbol, 2+2+2, and 3+2 analyses: one from the 4-symbol merge, five from the 2+2+2 merge, and five from the 3+2 merge.
 
 Together, these findings provide a structured basis for further investigation. They do not establish that the original cipher uses a binary mechanism, that `z`, `K`, and `M` are cryptographic keys, or that any listed name is the plaintext solution. The candidate correspondence is not independent confirmation and requires prospective testing.
 
