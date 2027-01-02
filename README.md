@@ -169,6 +169,7 @@ Run the count from a directory containing the two Census CSV input files:
 
 ```bash
 python scripts/06_z13_homophonic_search.py
+python scripts/09_z13_22_search.py
 ```
 
 The script accepts optional `--first-names`, `--last-names`, and `--output-prefix` arguments. It prints the concatenation total, the homophonic and bijective counts, and the partition-union check, and it writes the 674-row CSV.
@@ -581,8 +582,9 @@ The repository contains the single-pair two-symbol merge, two-pair 2+2 merge, fo
 - `data/05_z13_2merge_name_matches.csv` — all 207 matching rows from the two-symbol-merge experiment
 - `data/09_z13_22_name_matches.csv` — all 257 matching rows from the two-pair 2+2 experiment
 - `data/09_z13_22_hypothesis_summary.csv` — summary of the 210 two-pair 2+2 hypotheses
+- `scripts/09_z13_22_search.py` — reproducible two-pair 2+2 hypothesis generation and exact-pattern search
 
-The dedicated generation script for the 2+2 result files is not currently included in the repository. The output was cross-checked by rerunning the existing `scripts/06_z13_homophonic_search.py` workflow and obtaining the same results; adding a dedicated 2+2 generation script remains a reproducibility improvement for a future update.
+The 2+2 result files can be regenerated with `scripts/09_z13_22_search.py`. The script enumerates the 210 hypotheses formed by selecting four of the eight distinct cipher-symbol classes and partitioning them into two disjoint pairs. It writes both the complete matching rows and the hypothesis summary using the original glyph placeholders (`⊕`, `⊗`, and `⊥`) in the hypothesis columns.
 - `scripts/06_z13_homophonic_search.py` — homophonic and bijective concatenation count, plus the Bell(8) partition-union check
 - `data/06_z13_homophonic_name_matches.csv` — all 674 first-name/surname concatenations that fit the Z13 pattern under homophonic substitution, ranked by the marginal-count product proxy
 - `scripts/07_z13_entropy_csv_summary.py` — summary of H3 sampling-error, nearest-match, and Benjamini-Hochberg figures from `data/04_z13_repository_name_entropy.csv`
