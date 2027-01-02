@@ -361,7 +361,7 @@ This remains a hypothesis to be tested, not an established property of Z13.
 
 ### Overlap with Previously Published Z13 Candidate Research
 
-To identify possible overlaps with previously published Z13 candidates, we compared results from five pattern-search configurations: the four-symbol merge, the 3+2 grouping, the 2+2+2 grouping, the two-pair 2+2 merge, and the two-symbol single-pair merge. In the two-pair 2+2 experiment, two disjoint pairs of cipher-symbol classes are treated as separate merged groups. In the 09 result files, the normalized labels `P`, `T`, and `B` denote the original placeholders `⊕`, `⊗`, and `⊥`, respectively. These are alternative pattern-search assumptions, not independent confirmations.
+To identify possible overlaps with previously published Z13 candidates, we compared results from five pattern-search configurations: the four-symbol merge, the 3+2 grouping, the 2+2+2 grouping, the two-pair 2+2 merge, and the two-symbol single-pair merge. In the two-pair 2+2 experiment, two disjoint pairs of cipher-symbol classes are treated as separate merged groups. The result files use the same glyph placeholders as the rest of this README. These are alternative pattern-search assumptions, not independent confirmations.
 
 | Surname | Our candidate(s) | Method | Previously published candidate(s) |
 |---|---|---|---|
