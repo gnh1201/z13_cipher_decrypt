@@ -232,12 +232,31 @@ These are the five rows in the existing 2+2+2 result file whose three disjoint p
 | `A = z = ⊗ / K = M` | EILEENE | NEALEN | 34,560 |
 | `E = z = M / K = ⊥` | GENEVIVE | VINGE | 139,278 |
 
-### 7.4 Observations
+### 7.4 2+2 merge
+
+The separate two-pair 2+2 dataset was also filtered for hypotheses in which all three symbols `z` (stored as `⊕`), `K`, and `M` participate in the two pair constraints. This produces nine matching records:
+
+| Hypothesis | First name | Surname | Frequency-product proxy |
+|---|---|---|---:|
+| `N = z / K = M` | OUSSAMA | MALSOM | 159,528 |
+| `z = ⊥ / K = M` | ARLIENE | NEILAN | 66,052 |
+| `z = ⊗ / K = M` | ARLEENE | NEILAN | 262,186 |
+| `z = ⊗ / K = M` | ARLEENE | NEWLAN | 143,152 |
+| `z = ⊗ / K = M` | AILEENE | NEWLAN | 84,272 |
+| `z = ⊗ / K = M` | ARLEENE | NEYLAN | 81,301 |
+| `z = ⊗ / K = M` | REANNON | ONGARO | 63,909 |
+| `z = ⊗ / K = M` | RIANNON | ONGARO | 61,479 |
+| `z = ⊗ / K = M` | AILEENE | NEYLAN | 47,861 |
+
+These are the nine rows selected from the complete 257-row 2+2 matching dataset. The table includes only hypotheses where the pair constraints collectively involve `z`, `K`, and `M`; it does not include other 2+2 matches that omit one or more of these symbols.
+
+### 7.5 Observations
 
 - `GENEVEVE VINGE` appears under the strict four-symbol equality `E = z = K = M`.
 - `GENEVIVE VINGE` appears under a different 3+2 relation, `E = z = M / K = ⊥`. The shared surname is notable, although the two hypotheses are not equivalent.
 - `EILEENE NEWLEN` appears under `A = z = ⊗ / K = M`, connecting this candidate to a separate substitution structure.
-- The 2+2+2 results contain five matching records in which `z`, `K`, and `M` all participate in the three pair constraints. These results use different equivalence relationships and do not reproduce the exact candidates from the four-symbol or 3+2 experiments.
+- The 2+2+2 results contain five matching records in which `z`, `K`, and `M` all participate in the three pair constraints.
+- The 2+2 results add nine matching records in which `z`, `K`, and `M` all participate in the two pair constraints. These are not exact reproductions of the candidates from the four-symbol or 3+2 experiments.
 
 The frequency-product proxy is the product of the separate first-name and surname occurrence counts. It is a ranking aid, not a measured joint probability or evidence that a complete name occurred in the underlying population.
 
@@ -266,7 +285,7 @@ This revisit identifies several related structural observations:
 - P1, P2, and P3 form a closed triangular cycle, P1 ↔ P2 ↔ P3 ↔ P1, because each pair shares the repeated symbol `0` with the other two.
 - The first three pairs associate distinct symbols `z`, `K`, and `M` with the repeated symbol `0`.
 - The resulting working constraint `P(3) = P(5) = P(7)` is satisfied by `GENEVEVE VINGE` among the three previously compared candidates.
-- The broader merge-dataset filter produces 11 candidate records across the 4-symbol, 2+2+2, and 3+2 analyses: one from the 4-symbol merge, five from the 2+2+2 merge, and five from the 3+2 merge.
+- The broader merge-dataset filter produces 20 candidate records across the 4-symbol, 2+2+2, 3+2, and 2+2 analyses: one from the 4-symbol merge, five from the 2+2+2 merge, five from the 3+2 merge, and nine from the 2+2 merge.
 
 Together, these findings provide a structured basis for further investigation. They do not establish that the original cipher uses a binary mechanism, that `z`, `K`, and `M` are cryptographic keys, or that any listed name is the plaintext solution. The candidate correspondence is not independent confirmation and requires prospective testing.
 
