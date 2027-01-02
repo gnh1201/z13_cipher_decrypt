@@ -519,6 +519,19 @@ San Francisco is among the geographical areas associated with the Zodiac case, b
 
 The directory entries are based on searchable historical transcriptions; the original scanned pages should be consulted to verify them.
 
+
+## Post-1.1 Follow-Up Research
+
+After applying the Binary-Flip analysis method to Z32, I revisited Z13 using the same analytical approach. The purpose was to check whether the candidate results from the earlier Z13 research could be reproduced when the same method was applied consistently.
+
+The re-analysis reproduced the same candidate results reported in the earlier Z13 work, including **GENEVEVE VINGE**, **GENEVIVE VINGE**, and **EILEENE NEWLEN**. This provides a consistency check across the two stages of analysis; it does not independently prove that any candidate is the plaintext of Z13.
+
+The follow-up also identified a **closed triangular cyclic-reference structure** in the repeated-symbol connection graph. The three pair-level units form the cycle P1 ↔ P2 ↔ P3 ↔ P1 through the shared symbol `0`. Notably, this structure corresponds to the same central region of Z13 that the earlier analysis had identified as potentially containing symbols with a key-like or control-like role in candidate interpretation.
+
+Here, “cyclic reference” describes only the topology of the observed repeated-symbol connections. It does not imply execution flow, pointer references, or a specific mechanism in the original cipher. Likewise, the Binary-Flip representation is a bookkeeping model for symbol occurrences and does not imply that the original cipher uses binary encoding or a binary state machine.
+
+For the detailed transcription, zero-based positions, pair relationships, graph, candidate comparisons, and methodological caveats, see [`revisited_z13.md`](revisited_z13.md).
+
 ## 9. References
 
 - [Open Cryptology: On the 32-Character Zodiac Cipher](https://opencryptology.org/2023/982/text)
