@@ -522,15 +522,23 @@ The directory entries are based on searchable historical transcriptions; the ori
 
 ## Post-1.1 Follow-Up Research
 
-After applying the Binary-Flip analysis method to Z32, I revisited Z13 using the same analytical approach. The purpose was to check whether the candidate results from the earlier Z13 research could be reproduced when the same method was applied consistently.
+After applying the Binary-Flip analysis method to Z32, I revisited Z13 using the same analytical approach. The purpose was to examine the Z13 structure again and compare the candidate results already obtained through the repository's existing merge experiments. This comparison uses the **four-symbol merge**, **2+2+2 merge**, and **3+2 merge** datasets. It does not use the separate 2+2 merge experiment.
 
-The re-analysis reproduced the same candidate results reported in the earlier Z13 work, including **GENEVEVE VINGE**, **GENEVIVE VINGE**, and **EILEENE NEWLEN**. This provides a consistency check across the two stages of analysis; it does not independently prove that any candidate is the plaintext of Z13.
+The existing datasets contain the following results:
 
-The follow-up also identified a **closed triangular cyclic-reference structure** in the repeated-symbol connection graph. The three pair-level units form the cycle P1 ↔ P2 ↔ P3 ↔ P1 through the shared symbol `0`. Notably, this structure corresponds to the same central region of Z13 that the earlier analysis had identified as potentially containing symbols with a key-like or control-like role in candidate interpretation.
+| Experiment | Matching rows | Relevant candidate results |
+|---|---:|---|
+| Four-symbol merge | 2 | `GENEVEVE VINGE` |
+| 2+2+2 merge | 44 | No exact match for `GENEVEVE VINGE`, `GENEVIVE VINGE`, or `EILEENE NEWLEN` |
+| 3+2 merge | 74 | `GENEVIVE VINGE` and `EILEENE NEWLEN` |
+
+The four-symbol-merge result `GENEVEVE VINGE` and the 3+2 result `GENEVIVE VINGE` share the same surname and seven of eight first-name characters. The 3+2 dataset also contains `EILEENE NEWLEN`. The 2+2+2 dataset produces other exact pattern matches, but none of these three previously highlighted candidate strings appears as an exact result in that dataset. Therefore, the existing results do **not** show that all three experiments independently reproduce the same candidates.
+
+The follow-up structural review also identified a **closed triangular cyclic-reference structure** in the repeated-symbol connection graph. The three pair-level units form the cycle P1 ↔ P2 ↔ P3 ↔ P1 through the shared symbol `0`. This structure corresponds to the same central region of Z13 that the earlier analysis had identified as potentially containing symbols with a key-like or control-like role in candidate interpretation.
 
 Here, “cyclic reference” describes only the topology of the observed repeated-symbol connections. It does not imply execution flow, pointer references, or a specific mechanism in the original cipher. Likewise, the Binary-Flip representation is a bookkeeping model for symbol occurrences and does not imply that the original cipher uses binary encoding or a binary state machine.
 
-For the detailed transcription, zero-based positions, pair relationships, graph, candidate comparisons, and methodological caveats, see [`revisited_z13.md`](revisited_z13.md).
+For the detailed transcription, zero-based positions, pair relationships, graph, candidate comparisons, and methodological caveats, see [`revisited_z13.md`](revisited_z13.md). The underlying result files are [four-symbol merge](data/01_z13_census_quad_name_matches.csv), [2+2+2 merge](data/03_z13_222_name_matches.csv), and [3+2 merge](data/02_z13_32_name_matches.csv).
 
 ## 9. References
 
