@@ -128,15 +128,16 @@ def walk(node, target, position, mapping, used, found):
 
 
 def make_hypotheses():
-    """Yield the 210 pair-pair hypotheses in deterministic order."""
-    for selected in combinations(SYMBOLS, 4):
-        a, b, c, d = selected
-        pairings = (
-            ((a, b), (c, d)),
-            ((a, c), (b, d)),
-            ((a, d), (b, c)),
-        )
-        for pair_1, pair_2 in pairings:
+    """Yield each unordered pair-pair hypothesis once in stable pair order."""
+    symbol_index = {symbol: index for index, symbol in enumerate(SYMBOLS)}
+    pairs = list(combinations(SYMBOLS, 2))
+    for pair_1 in pairs:
+        first_index = symbol_index[pair_1[0]]
+        remaining = [
+            symbol for symbol in SYMBOLS
+            if symbol not in pair_1 and symbol_index[symbol] > first_index
+        ]
+        for pair_2 in combinations(remaining, 2):
             yield pair_1, pair_2
 
 
