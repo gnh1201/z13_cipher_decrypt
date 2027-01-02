@@ -116,11 +116,25 @@ P1   P2   P3   P4
 | P2 | P3 | `0` | 6 → 8 |
 | P3 | Block 4 | `M` | 7 → 12 |
 
-P1, P2, and P3 form a triangle through the shared symbol `0`. P4 connects to Block 1 through `N`, while P3 connects to Block 4 through `M`. Block 1 and Block 4 also connect directly through `A`.
+**The three connections among P1, P2, and P3 form a closed triangular cycle (a cyclic reference), not merely three unrelated pairwise links.** Each pair shares the symbol `0`: P1 ↔ P2 (positions 4 and 6), P2 ↔ P3 (positions 6 and 8), and P3 ↔ P1 (positions 8 and 4). Following these links returns to the starting pair, completing the cycle:
+
+```mermaid
+flowchart TD
+    P1["P1: z 0"]
+    P2["P2: K 0"]
+    P3["P3: M 0"]
+    P1 ---|"0 · positions 4–6"| P2
+    P2 ---|"0 · positions 6–8"| P3
+    P3 ---|"0 · positions 8–4"| P1
+```
+
+This is an undirected structural cycle in the repeated-symbol connection graph. The term "cyclic reference" describes the closed topology of the pair connections; it does not imply execution flow, pointer references, or a mechanism in the original cipher.
+
+P4 is outside this triangle. It connects to Block 1 through `N`, while P3 connects to Block 4 through `M`. Block 1 and Block 4 also connect directly through `A`.
 
 ### 4.2 Pair-level interpretation
 
-The four pairs produce an alternating bookkeeping pattern, `11 → 10 → 11 → 10`. The repeated-symbol triangle and the alternating binary pattern are two different kinds of observations and should be analyzed separately.
+The four pairs produce an alternating bookkeeping pattern, `11 → 10 → 11 → 10`. The **closed triangular cycle P1 → P2 → P3 → P1** is a repeated-symbol topology: every edge is established by the shared symbol `0`. It is distinct from the alternating binary bookkeeping pattern and the two observations should be analyzed separately.
 
 ## 5. Investigating z, K, and M
 
@@ -251,6 +265,7 @@ This revisit identifies several related structural observations:
 - The 13-position sequence admits a `3 + 4 + 4 + 2` partition in which the two middle blocks share the bookkeeping output `1110`.
 - Repeated symbols connect the blocks, with Block 3 acting as a central node in the preliminary graph.
 - Combining the middle blocks into four two-symbol pairs produces the alternating pattern `11 → 10 → 11 → 10`.
+- P1, P2, and P3 form a closed triangular cycle, P1 ↔ P2 ↔ P3 ↔ P1, because each pair shares the repeated symbol `0` with the other two.
 - The first three pairs associate distinct symbols `z`, `K`, and `M` with the repeated symbol `0`.
 - The resulting working constraint `P(3) = P(5) = P(7)` is satisfied by `GENEVEVE VINGE` among the three previously compared candidates.
 - The broader merge-dataset filter produces 15 candidate records across the 4-symbol, 2+2, and 3+2 analyses.
