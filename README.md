@@ -543,7 +543,7 @@ The directory entries are based on searchable historical transcriptions; the ori
 
 ## Post-1.1 Follow-Up Research
 
-After applying the Binary-Flip analysis method to Z32, I revisited Z13 using the same analytical approach. The purpose was to examine the Z13 structure again and check the existing candidate results using the repository's previously generated merge datasets. This structural follow-up filters the **four-symbol merge**, **2+2+2 merge**, and **3+2 merge** datasets; it does not generate a new candidate set. The separate two-pair **2+2** experiment is outside the scope of this particular follow-up section and is discussed separately in the candidate-overlap analysis above.
+After applying the Binary-Flip analysis method to Z32, I revisited Z13 using the same analytical approach. The purpose was to examine the Z13 structure again and check the existing candidate results using the repository's previously generated merge datasets. This structural follow-up filters the **four-symbol merge**, **2+2+2 merge**, **3+2 merge**, and two-pair **2+2** datasets; it does not generate a new candidate set. The two-pair 2+2 results are included here alongside the other merge datasets.
 
 The existing datasets contain the following results:
 
@@ -552,14 +552,15 @@ The existing datasets contain the following results:
 | Four-symbol merge | 2 | `GENEVEVE VINGE` |
 | 2+2+2 merge | 44 | No exact match for `GENEVEVE VINGE`, `GENEVIVE VINGE`, or `EILEENE NEWLEN` |
 | 3+2 merge | 74 | `GENEVIVE VINGE` and `EILEENE NEWLEN` |
+| Two-pair 2+2 merge | 257 | No exact match for `GENEVEVE VINGE`, `GENEVIVE VINGE`, or `EILEENE NEWLEN` |
 
-Filtering the existing merge results recovers `GENEVEVE VINGE` from the four-symbol dataset, and `GENEVIVE VINGE` and `EILEENE NEWLEN` from the 3+2 dataset. `GENEVEVE VINGE` and `GENEVIVE VINGE` share the same surname and seven of eight first-name characters. The 2+2+2 dataset produces other exact pattern matches, but none of these three previously highlighted candidate strings appears as an exact result in that dataset. Therefore, the existing results do **not** show that all three experiments independently reproduce the same candidates.
+Filtering the existing merge results recovers `GENEVEVE VINGE` from the four-symbol dataset, and `GENEVIVE VINGE` and `EILEENE NEWLEN` from the 3+2 dataset. `GENEVEVE VINGE` and `GENEVIVE VINGE` share the same surname and seven of eight first-name characters. The 2+2+2 and two-pair 2+2 datasets produce other exact pattern matches, but none of these three previously highlighted candidate strings appears as an exact result in either dataset. Therefore, the existing results do **not** show that all four experiments independently reproduce the same candidates.
 
 The follow-up structural review also identified a **closed triangular cyclic-reference structure** in the repeated-symbol connection graph. The three pair-level units form the cycle P1 ↔ P2 ↔ P3 ↔ P1 through the shared symbol `0`. This structure corresponds to the same central region of Z13 that the earlier analysis had identified as potentially containing symbols with a key-like or control-like role in candidate interpretation.
 
 Here, “cyclic reference” describes only the topology of the observed repeated-symbol connections. It does not imply execution flow, pointer references, or a specific mechanism in the original cipher. Likewise, the Binary-Flip representation is a bookkeeping model for symbol occurrences and does not imply that the original cipher uses binary encoding or a binary state machine.
 
-For the detailed transcription, zero-based positions, pair relationships, graph, candidate comparisons, and methodological caveats, see [`revisited_z13.md`](revisited_z13.md). The underlying result files used in this structural follow-up are [four-symbol merge](data/01_z13_census_quad_name_matches.csv), [2+2+2 merge](data/03_z13_222_name_matches.csv), and [3+2 merge](data/02_z13_32_name_matches.csv). The separate 2+2 experiment is documented in [its matching results](data/09_z13_22_name_matches.csv) and [hypothesis summary](data/09_z13_22_hypothesis_summary.csv).
+For the detailed transcription, zero-based positions, pair relationships, graph, candidate comparisons, and methodological caveats, see [`revisited_z13.md`](revisited_z13.md). The underlying result files used in this structural follow-up are [four-symbol merge](data/01_z13_census_quad_name_matches.csv), [2+2+2 merge](data/03_z13_222_name_matches.csv), [3+2 merge](data/02_z13_32_name_matches.csv), and the two-pair [2+2 matching results](data/09_z13_22_name_matches.csv) and [2+2 hypothesis summary](data/09_z13_22_hypothesis_summary.csv).
 
 ## 9. References
 
