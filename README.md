@@ -114,7 +114,7 @@ The following aggregate counts are from the reported runs using the supplied Cen
 | 4 | 70 | 2 | 2 |
 | 5 | 56 | 0 | 0 |
 
-These are matching rows across hypotheses, not necessarily unique people or unique full-name strings. One string may match more than one hypothesis.
+The table above covers the single-group merge experiments. The multi-group experiments are summarized separately below. These are matching rows across hypotheses, not necessarily unique people or unique full-name strings. One string may match more than one hypothesis.
 
 ### Additional experiment: two separate merge groups (3+2)
 
@@ -126,6 +126,16 @@ There are 560 such hypotheses. Using the same exact 13-position equality-pattern
 |---|---:|---:|---:|
 | 3+2 | 560 | 24 | 74 |
 
+
+### Additional experiment: two disjoint pairs (2+2)
+
+A separate experiment tested two disjoint pairs of cipher-symbol classes simultaneously. Each pair is treated as its own merged symbol class; the two pairs are not merged with each other, and all unselected symbol classes remain distinct. The search enumerated 210 hypotheses. Of these, 61 produced at least one exact 13-position pattern match, yielding 257 matching rows.
+
+| Experiment | Hypotheses tested | Hypotheses with at least one match | Matching rows |
+|---|---:|---:|---:|
+| 2+2 | 210 | 61 | 257 |
+
+The matching rows and hypothesis summary are available in [`data/09_z13_22_name_matches.csv`](data/09_z13_22_name_matches.csv) and [`data/09_z13_22_hypothesis_summary.csv`](data/09_z13_22_hypothesis_summary.csv).
 
 ### Candidate Comparison Across the Four-Symbol and 3+2 Experiments
 
@@ -351,7 +361,7 @@ This remains a hypothesis to be tested, not an established property of Z13.
 
 ### Overlap with Previously Published Z13 Candidate Research
 
-To identify possible overlaps with previously published Z13 candidates, we compared results from four pattern-search configurations: the four-symbol merge, the 3+2 grouping, the 2+2+2 grouping, and the two-pair 2+2 merge. The 2+2 experiment tests two disjoint pairs of cipher-symbol classes as separate merged groups. These are alternative pattern-search assumptions, not independent confirmations.
+To identify possible overlaps with previously published Z13 candidates, we compared results from five pattern-search configurations: the four-symbol merge, the 3+2 grouping, the 2+2+2 grouping, the two-pair 2+2 merge, and the two-symbol single-pair merge. In the two-pair 2+2 experiment, two disjoint pairs of cipher-symbol classes are treated as separate merged groups. These are alternative pattern-search assumptions, not independent confirmations.
 
 | Surname | Our candidate(s) | Method | Previously published candidate(s) |
 |---|---|---|---|
@@ -525,7 +535,7 @@ The directory entries are based on searchable historical transcriptions; the ori
 
 ## Post-1.1 Follow-Up Research
 
-After applying the Binary-Flip analysis method to Z32, I revisited Z13 using the same analytical approach. The purpose was to examine the Z13 structure again and check the existing candidate results using the repository's previously generated merge datasets. Filtering those existing results uses the **four-symbol merge**, **2+2+2 merge**, and **3+2 merge** datasets; it does not generate a new candidate set. The separate 2+2 merge experiment is not included.
+After applying the Binary-Flip analysis method to Z32, I revisited Z13 using the same analytical approach. The purpose was to examine the Z13 structure again and check the existing candidate results using the repository's previously generated merge datasets. This structural follow-up filters the **four-symbol merge**, **2+2+2 merge**, and **3+2 merge** datasets; it does not generate a new candidate set. The separate two-pair **2+2** experiment is outside the scope of this particular follow-up section and is discussed separately in the candidate-overlap analysis above.
 
 The existing datasets contain the following results:
 
@@ -541,7 +551,7 @@ The follow-up structural review also identified a **closed triangular cyclic-ref
 
 Here, “cyclic reference” describes only the topology of the observed repeated-symbol connections. It does not imply execution flow, pointer references, or a specific mechanism in the original cipher. Likewise, the Binary-Flip representation is a bookkeeping model for symbol occurrences and does not imply that the original cipher uses binary encoding or a binary state machine.
 
-For the detailed transcription, zero-based positions, pair relationships, graph, candidate comparisons, and methodological caveats, see [`revisited_z13.md`](revisited_z13.md). The underlying result files are [four-symbol merge](data/01_z13_census_quad_name_matches.csv), [2+2+2 merge](data/03_z13_222_name_matches.csv), and [3+2 merge](data/02_z13_32_name_matches.csv).
+For the detailed transcription, zero-based positions, pair relationships, graph, candidate comparisons, and methodological caveats, see [`revisited_z13.md`](revisited_z13.md). The underlying result files used in this structural follow-up are [four-symbol merge](data/01_z13_census_quad_name_matches.csv), [2+2+2 merge](data/03_z13_222_name_matches.csv), and [3+2 merge](data/02_z13_32_name_matches.csv). The separate 2+2 experiment is documented in [its matching results](data/09_z13_22_name_matches.csv) and [hypothesis summary](data/09_z13_22_hypothesis_summary.csv).
 
 ## 9. References
 
@@ -552,7 +562,7 @@ For the detailed transcription, zero-based positions, pair relationships, graph,
 
 ## 10. Repository files
 
-The repository contains the two-symbol-merge, four-symbol-merge, 3+2, 2+2+2, and homophonic-count experiments, plus the entropy comparison files:
+The repository contains the single-pair two-symbol merge, two-pair 2+2 merge, four-symbol merge, 3+2 grouping, 2+2+2 grouping, and homophonic-count experiments, plus the entropy comparison files:
 
 - `scripts/01_z13_quad_merge_search.py` — four-symbol-merge search script
 - `scripts/02_z13_32_validation.py` — 3+2 hypothesis generation and exact-pattern validation script
@@ -569,6 +579,9 @@ The repository contains the two-symbol-merge, four-symbol-merge, 3+2, 2+2+2, and
 - `scripts/05_z13_2merge_search.py` — two-symbol-merge search script
 - `data/05_z13_2merge_hypothesis_summary.csv` — two-symbol-merge hypothesis summary
 - `data/05_z13_2merge_name_matches.csv` — all 207 matching rows from the two-symbol-merge experiment
+- `scripts/09_z13_22_search.py` — two disjoint-pair 2+2 hypothesis generation and exact-pattern search script
+- `data/09_z13_22_name_matches.csv` — all 257 matching rows from the two-pair 2+2 experiment
+- `data/09_z13_22_hypothesis_summary.csv` — summary of the 210 two-pair 2+2 hypotheses
 - `scripts/06_z13_homophonic_search.py` — homophonic and bijective concatenation count, plus the Bell(8) partition-union check
 - `data/06_z13_homophonic_name_matches.csv` — all 674 first-name/surname concatenations that fit the Z13 pattern under homophonic substitution, ranked by the marginal-count product proxy
 - `scripts/07_z13_entropy_csv_summary.py` — summary of H3 sampling-error, nearest-match, and Benjamini-Hochberg figures from `data/04_z13_repository_name_entropy.csv`
@@ -624,7 +637,7 @@ Suggested next steps:
 
 This research combines an initial structural investigation of Z13 with follow-up statistical and documentary analysis. The initial work examined repeated-symbol relationships and alternative grouping configurations to generate candidate patterns. The follow-up work evaluated these candidates through entropy comparisons with known Zodiac ciphers and searches for similar names in historical records.
 
-Two grouping experiments produced the closely related candidates `GENEVEVE VINGE` and `GENEVIVE VINGE`. Both share the same 8+5 character structure and seven of eight first-name characters in the same positions. Another candidate, `EILEENE NEWLEN`, had already appeared in the initial pattern-matching results but attracted further attention during subsequent entropy analysis because of its close numerical H3 match to Z340. A similar name, `Eileen Newlen`, was also found in historical directories.
+The four-symbol and 3+2 grouping experiments produced the closely related candidates `GENEVEVE VINGE` and `GENEVIVE VINGE`. The separate two-pair 2+2 experiment also produced the exact full-name string `EDDIE RESENDES`, which matches a candidate listed in David Oranchak's earlier Z13 discussion. Both share the same 8+5 character structure and seven of eight first-name characters in the same positions. Another candidate, `EILEENE NEWLEN`, had already appeared in the initial pattern-matching results but attracted further attention during subsequent entropy analysis because of its close numerical H3 match to Z340. A similar name, `Eileen Newlen`, was also found in historical directories.
 
 These observations provide different avenues for further examination, but do not independently validate any candidate. The grouping experiments share the same ciphertext and Census datasets, while the entropy comparisons rely on a simplified simulation model. Pattern agreement alone does not distinguish any of the 674 homophonic combinations, and a directory-name resemblance does not by itself make a candidate more likely than the others.
 
