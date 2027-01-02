@@ -522,7 +522,7 @@ The directory entries are based on searchable historical transcriptions; the ori
 
 ## Post-1.1 Follow-Up Research
 
-After applying the Binary-Flip analysis method to Z32, I revisited Z13 using the same analytical approach. The purpose was to examine the Z13 structure again and compare the candidate results already obtained through the repository's existing merge experiments. This comparison uses the **four-symbol merge**, **2+2+2 merge**, and **3+2 merge** datasets. It does not use the separate 2+2 merge experiment.
+After applying the Binary-Flip analysis method to Z32, I revisited Z13 using the same analytical approach. The purpose was to examine the Z13 structure again and check the existing candidate results using the repository's previously generated merge datasets. Filtering those existing results uses the **four-symbol merge**, **2+2+2 merge**, and **3+2 merge** datasets; it does not generate a new candidate set. The separate 2+2 merge experiment is not included.
 
 The existing datasets contain the following results:
 
@@ -532,7 +532,7 @@ The existing datasets contain the following results:
 | 2+2+2 merge | 44 | No exact match for `GENEVEVE VINGE`, `GENEVIVE VINGE`, or `EILEENE NEWLEN` |
 | 3+2 merge | 74 | `GENEVIVE VINGE` and `EILEENE NEWLEN` |
 
-The four-symbol-merge result `GENEVEVE VINGE` and the 3+2 result `GENEVIVE VINGE` share the same surname and seven of eight first-name characters. The 3+2 dataset also contains `EILEENE NEWLEN`. The 2+2+2 dataset produces other exact pattern matches, but none of these three previously highlighted candidate strings appears as an exact result in that dataset. Therefore, the existing results do **not** show that all three experiments independently reproduce the same candidates.
+Filtering the existing merge results recovers `GENEVEVE VINGE` from the four-symbol dataset, and `GENEVIVE VINGE` and `EILEENE NEWLEN` from the 3+2 dataset. `GENEVEVE VINGE` and `GENEVIVE VINGE` share the same surname and seven of eight first-name characters. The 2+2+2 dataset produces other exact pattern matches, but none of these three previously highlighted candidate strings appears as an exact result in that dataset. Therefore, the existing results do **not** show that all three experiments independently reproduce the same candidates.
 
 The follow-up structural review also identified a **closed triangular cyclic-reference structure** in the repeated-symbol connection graph. The three pair-level units form the cycle P1 ↔ P2 ↔ P3 ↔ P1 through the shared symbol `0`. This structure corresponds to the same central region of Z13 that the earlier analysis had identified as potentially containing symbols with a key-like or control-like role in candidate interpretation.
 
