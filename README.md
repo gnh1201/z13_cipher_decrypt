@@ -137,6 +137,14 @@ A separate experiment tested two disjoint pairs of cipher-symbol classes simulta
 
 The matching rows and hypothesis summary are available in [`data/09_z13_22_name_matches.csv`](data/09_z13_22_name_matches.csv) and [`data/09_z13_22_hypothesis_summary.csv`](data/09_z13_22_hypothesis_summary.csv).
 
+The 2+2 matching files can be regenerated from the repository root, with the two Census CSV input files in the current working directory:
+
+```bash
+python scripts/09_z13_22_search.py
+```
+
+The script accepts optional `--first-names`, `--last-names`, and `--output-prefix` arguments. It writes the matching rows and hypothesis summary. Its output preserves the established hypothesis-group ordering in `data/09_z13_22_name_matches.csv`, with candidates ranked within each hypothesis by the marginal-count product proxy.
+
 ### Candidate Comparison Across the Four-Symbol and 3+2 Experiments
 
 The four-symbol-merge and 3+2 experiments produced two candidates with the same surname and very similar first names:
@@ -169,7 +177,6 @@ Run the count from a directory containing the two Census CSV input files:
 
 ```bash
 python scripts/06_z13_homophonic_search.py
-python scripts/09_z13_22_search.py
 ```
 
 The script accepts optional `--first-names`, `--last-names`, and `--output-prefix` arguments. It prints the concatenation total, the homophonic and bijective counts, and the partition-union check, and it writes the 674-row CSV.
@@ -382,7 +389,7 @@ To identify possible overlaps with previously published Z13 candidates, we compa
 | MANANTAN | `ATTIA MANANTAN` | 2+2+2 | Same proposal above |
 | VANARMAN | `AAMNA VANARMAN` | 3+2 | `AIMNOTONORMAN` (Matthew Dominik) |
 
-**Exact full-name match — `EDDIE RESENDES`:** The 2+2 experiment reproduced the complete first-name and surname string `EDDIE RESENDES`, character for character, matching the candidate listed in David Oranchak's earlier Z13 candidate discussion. In `data/09_z13_22_name_matches.csv`, it appears under the hypothesis `A=⊗ ; E=N` (rank 1 within that hypothesis), with a marginal-count product proxy of 178,978,400. This is an exact textual overlap between a name in the external discussion and a row in the Census-based pattern-search output. It should not be treated as stronger evidence of a solution: `EDDIE RESENDES` also ranks third by the same marginal-count product proxy among the 674 candidates in the separate homophonic-substitution results. The frequency product is only a rough sorting proxy, not a full-name frequency or probability.
+**Exact full-name match — `EDDIE RESENDES`:** The 2+2 experiment produced the complete first-name and surname string `EDDIE RESENDES`, character for character, matching the candidate listed in David Oranchak's earlier Z13 candidate discussion. In `data/09_z13_22_name_matches.csv`, it appears under the hypothesis `A=⊗ ; E=N` (rank 1 within that hypothesis), with a marginal-count product proxy of 178,978,400. This is an exact textual overlap between a name in the external discussion and a row in the Census-based pattern-search output. It should not be treated as stronger evidence of a solution: `EDDIE RESENDES` also ranks third by the same marginal-count product proxy among the 674 candidates in the separate homophonic-substitution results. The frequency product is only a rough sorting proxy, not a full-name frequency or probability.
 
 The exact surname overlaps are **HABASH**, **HARRAH**, and **RESENDES**. `REZENDEZ` is a spelling-similar result to `RESENDES`, not an exact surname match. The 2+2 result `EDDIE RESENDES` is the exact full-name overlap; the `ENDRE REZENDEZ` row from 2+2+2 is only a spelling-similar surname case. **HANASH** and **HADASH** are spelling variants resembling **HABASH**, rather than exact surname matches. For HARRAH, our search returned three first-name variants across two configurations: `AIRIANA` in 2+2+2, and `AARIANA` and `ARRIANA` in 3+2. The previously published candidate is `ADRIAN A HARRAH`; none of our complete names is an exact match.
 
