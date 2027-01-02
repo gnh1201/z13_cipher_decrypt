@@ -579,7 +579,6 @@ The repository contains the single-pair two-symbol merge, two-pair 2+2 merge, fo
 - `scripts/05_z13_2merge_search.py` — two-symbol-merge search script
 - `data/05_z13_2merge_hypothesis_summary.csv` — two-symbol-merge hypothesis summary
 - `data/05_z13_2merge_name_matches.csv` — all 207 matching rows from the two-symbol-merge experiment
-- `scripts/09_z13_22_search.py` — two disjoint-pair 2+2 hypothesis generation and exact-pattern search script
 - `data/09_z13_22_name_matches.csv` — all 257 matching rows from the two-pair 2+2 experiment
 - `data/09_z13_22_hypothesis_summary.csv` — summary of the 210 two-pair 2+2 hypotheses
 - `scripts/06_z13_homophonic_search.py` — homophonic and bijective concatenation count, plus the Bell(8) partition-union check
