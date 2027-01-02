@@ -29,7 +29,7 @@ DATA_DIR = REPO_ROOT / "data"
 
 CIPHER = ["A", "E", "N", "⊕", "⊗", "K", "⊗", "M", "⊗", "⊥", "N", "A", "M"]
 SYMBOLS = list(dict.fromkeys(CIPHER))
-END = "\\0"
+END = '\0'
 
 
 def clean(value):
@@ -182,7 +182,7 @@ def find_matches(pattern, firsts_by_length, tries):
 def write_csv(path, fields, rows):
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=fields, lineterminator="\\n")
+        writer = csv.DictWriter(stream, fieldnames=fields, lineterminator='\n')
         writer.writeheader()
         writer.writerows(rows)
 
